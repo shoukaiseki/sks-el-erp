@@ -8,4 +8,4 @@ const sksUtils={
 
 
 
-module.exports = sksUtils
+module.exports.sksUtils = sksUtils
