@@ -1,5 +1,6 @@
 import Vue from 'vue'
-import {isNullOrUndefined, strIfEmpty, strIsEmpty, strLength} from "./lib/core";
+import {baseFormatOptionLabel, isNullOrUndefined, strIfEmpty, strIsEmpty, strLength} from "./lib/core";
+import {isExternal} from "./lib/validate";
 
 
 const sksUtils={
@@ -7,7 +8,8 @@ const sksUtils={
     strIsEmpty,
     strIfEmpty,
     strLength,
-    baseFormatOptionLabel
+    baseFormatOptionLabel,
+    isExternal,
 }
 
 
