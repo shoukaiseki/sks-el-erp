@@ -7,5 +7,4 @@ const sksUtils={
 }
 
 
-
-module.exports.sksUtils = sksUtils
+Vue.prototype.sksUtils=sksUtils
