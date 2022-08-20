@@ -1,4 +1,4 @@
-import defaultSettings from '@/settings'
+import defaultSettings from '/examples/settings'
 
 const { sideTheme, showSettings, topNav, tagsView, fixedHeader, sidebarLogo, dynamicTitle } = defaultSettings
 
