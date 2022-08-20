@@ -6,7 +6,8 @@ const sksUtils={
     isNullOrUndefined,
     strIsEmpty,
     strIfEmpty,
-    strLength
+    strLength,
+    baseFormatOptionLabel
 }
 
 
