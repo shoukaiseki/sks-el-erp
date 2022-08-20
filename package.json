@@ -1,0 +1,18 @@
+{
+  "name": "sks-plugin-el-erp",
+  "version": "1.0.0",
+  "description": "用于erp的element扩展",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vue-cli-service serve"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://gitee.com/shoukaiseki/sks-plugin-el-erp.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "vue": "2.6.12"
+  }
+}
