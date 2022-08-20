@@ -1,9 +1,12 @@
 import Vue from 'vue'
-import {isNullOrUndefined} from "./lib/core";
+import {isNullOrUndefined, strIfEmpty, strIsEmpty, strLength} from "./lib/core";
 
 
 const sksUtils={
-    isNullOrUndefined
+    isNullOrUndefined,
+    strIsEmpty,
+    strIfEmpty,
+    strLength
 }
 
 
