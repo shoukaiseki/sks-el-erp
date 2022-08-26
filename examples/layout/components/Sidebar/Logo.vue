@@ -14,8 +14,8 @@
 </template>
 
 <script>
-import logoImg from '/src/assets/logo/logo.png'
-import variables from '/src/assets/styles/variables.scss'
+import logoImg from '/examples/assets/logo/logo.png'
+import variables from '/examples/assets/styles/variables.scss'
 
 export default {
   name: 'SidebarLogo',

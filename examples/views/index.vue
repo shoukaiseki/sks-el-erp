@@ -1,5 +1,6 @@
 <template>
   <div class="app-container home">
+      hello
   </div>
 </template>
 

@@ -2,7 +2,7 @@
 const TokenKey = 'Admin-Token'
 
 export function getToken() {
-  return Cookies.get(TokenKey)
+  return 'asus'
 }
 
 const user = {
