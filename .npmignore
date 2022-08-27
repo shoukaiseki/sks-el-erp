@@ -1,9 +1,11 @@
-/node_modules
+docs
+node_modules/
 npm-debug.log
 /src
 /examples
 /build
 npm-build.sh
-
+serverless.yml
 npm-**
 package-lock.json
+.temp

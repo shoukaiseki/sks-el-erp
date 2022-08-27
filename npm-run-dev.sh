@@ -18,5 +18,5 @@
 #===============================================================================
 
 set -o nounset                              # Treat unset variables as an error
-npm run dev --port=28080 --target=http://localhost:18080
+npm run docs:dev
 

@@ -18,6 +18,6 @@
 #===============================================================================
 
 set -o nounset                              # Treat unset variables as an error
-npm run build:prod
-tar zcvf /tmp/win/sksdist.tar.gz dist/
+npm run docs:build
+#tar zcvf /tmp/win/autumnErpDist.tar.gz dist/
 

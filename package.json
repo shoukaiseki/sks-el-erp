@@ -1,49 +1,23 @@
 {
   "name": "sks-plugin-el-erp",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "description": "用于erp的element扩展",
   "main": "index.js",
   "author": "shoukaiseki",
-  "license": "MIT",
   "scripts": {
-    "dev": "vue-cli-service serve examples/main.js"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vuepress dev docs --port 28088",
+    "docs:dev": "vuepress dev docs --port 28088 --temp .temp",
+    "docs:build": "vuepress build docs"
   },
-  "repository": {
-    "type": "git",
-    "url": "https://gitee.com/shoukaiseki/sks-plugin-el-erp.git"
-  },
-  "dependencies": {
-    "element-ui": "2.15.8",
-    "js-cookie": "3.0.1",
-    "vue": "2.6.12",
-    "vue-router": "3.4.9",
-    "vuex": "3.6.0"
-  },
+  "license": "MIT",
   "devDependencies": {
-    "@vue/cli-plugin-babel": "4.4.6",
-    "@vue/cli-plugin-eslint": "4.4.6",
-    "@vue/cli-service": "4.4.6",
-    "babel-eslint": "10.1.0",
-    "babel-plugin-dynamic-import-node": "2.3.3",
-    "chalk": "4.1.0",
-    "compression-webpack-plugin": "5.0.2",
-    "connect": "3.6.6",
-    "eslint": "7.15.0",
-    "eslint-plugin-vue": "7.2.0",
-    "lint-staged": "10.5.3",
-    "runjs": "4.4.2",
-    "sass": "1.32.13",
-    "sass-loader": "10.1.1",
-    "script-ext-html-webpack-plugin": "2.1.5",
-    "svg-sprite-loader": "5.1.1",
-    "vue-template-compiler": "2.6.12"
+    "vue": "2.7.10",
+    "element-ui": "2.15.3",
+    "chalk": "2.4.2",
+    "vuepress": "1.9.7",
+    "vuepress-plugin-demo-container": "0.2.0",
+    "@vuepress/plugin-active-header-links": "2.0.0-beta.36"
   },
-  "engines": {
-    "node": ">=8.9",
-    "npm": ">= 3.0.0"
-  },
-  "browserslist": [
-    "> 1%",
-    "last 2 versions"
-  ]
+  "dependencies": {}
 }

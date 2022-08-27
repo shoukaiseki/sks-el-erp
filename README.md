@@ -12,6 +12,9 @@ npm publish
 #npm unpublish
 ```
 
+## 依赖说明
 
-
-
+```
+npm版本               6.14.12
+nodejs版本            v10.24.1
+```
