@@ -4,15 +4,8 @@ const docsRoot = path.join(__dirname,'..', '..');
 const readFile = require('./readFile');
 
 const pluginElErp = readFile(docsRoot + '/sksPluginElErp');
-const vuepress =  readFile(docsRoot + '/sksVuepress');
 
 const navbar=[
-  {
-    text: '说明',
-    //activeMatch 参数在 vuepress 2.x 版本才有,而且需要node12以上才行,所以暂时放弃该功能
-    activeMatch: `^/sksVuepress/10.介绍/01.translation`,
-    link: '/sksVuepress/10.介绍/01.translation'
-  },
   {
     text: 'elErp扩展',
     activeMatch: `^/sksPluginElErp/`,
@@ -31,7 +24,6 @@ const themeConfig = {
 
   sidebar: {
     '/sksPluginElErp/': pluginElErp,
-    '/sksVuepress/': vuepress,
   },
 };
 
