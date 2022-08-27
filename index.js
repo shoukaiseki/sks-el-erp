@@ -1,5 +1,12 @@
 import Vue from 'vue'
-import {baseFormatOptionLabel, isNullOrUndefined, strIfEmpty, strIsEmpty, strLength} from "./lib/core";
+import {
+    baseFormatOptionLabel,
+    clearFormValidate, formatOssUrl,
+    isNullOrUndefined, safeGet, safeGetNullEmpty, safeGetStr,
+    strIfEmpty,
+    strIsEmpty,
+    strLength
+} from "./lib/core";
 import {isExternal} from "./lib/validate";
 import {msgError, msgInfo, msgLoading, msgSuccess} from "./lib/modal";
 
@@ -11,6 +18,10 @@ const sksUtils={
     strLength,
     baseFormatOptionLabel,
     isExternal,
+    safeGet,
+    safeGetStr,
+    safeGetNullEmpty,
+    formatOssUrl,
 }
 
 const sksModal={
@@ -20,8 +31,11 @@ const sksModal={
     msgInfo,
 }
 
+Vue.prototype.clearFormValidate=clearFormValidate
 Vue.prototype.sksUtils=sksUtils
 Vue.prototype.sksModal=sksModal
 
 import SksButton from "./lib/ui/SksButton";
 Vue.component('SksButton', SksButton)
+import SksDateYmdRange from "./lib/ui/SksDateYmdRange";
+Vue.component('SksDateYmdRange', SksDateYmdRange)
