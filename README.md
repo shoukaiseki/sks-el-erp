@@ -24,3 +24,67 @@ npm publish --tag beta
 npm版本               6.14.12
 nodejs版本            v10.24.1
 ```
+
+
+
+## nginx配置
+### 开发配置
+
+```nginx
+server {
+	listen       38088;
+	server_name  location;
+
+	location /{
+		proxy_set_header Host $http_host;
+		proxy_set_header X-Real-IP $remote_addr;
+		proxy_set_header REMOTE-HOST $remote_addr;
+		proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+		proxy_pass http://127.0.0.1:28088/;
+	}
+	
+	location /sks-plugin-el-erp/ {
+		#location 路径不能改,实际目录为 /home/shoukaiseki/gitwork/sks-plugin-el-erp;
+		#否则无法正确映射到实际路径
+		root  /home/shoukaiseki/gitwork;
+		autoindex on;                          #开启目录浏览功能；   
+		autoindex_exact_size off;            #关闭详细文件大小统计，让文件大小显示MB，GB单位，默认为b；   
+		autoindex_localtime on;              #开启以服务器本地时区显示文件修改日期！   
+	}
+}
+
+```
+### 正式配置
+
+```nginx
+server {
+	#fastcgi_intercept_errors on;
+	listen       80;
+	server_name  www.shoukaiseki.top;
+
+	location /{
+
+		proxy_set_header Host $http_host;
+		proxy_set_header X-Real-IP $remote_addr;
+		proxy_set_header REMOTE-HOST $remote_addr;
+		proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+		proxy_pass http://127.0.0.1:81/syntaxhighlighter/;
+	}
+	
+	location /sks-plugin-el-erp/ {
+		#location 路径不能改,实际目录为 D:/gitproject/sks-plugin-el-erp;
+		#否则无法正确映射到实际路径
+		root   D:/gitproject/;
+		autoindex on;                          #开启目录浏览功能；   
+		autoindex_exact_size off;            #关闭详细文件大小统计，让文件大小显示MB，GB单位，默认为b；   
+		autoindex_localtime on;              #开启以服务器本地时区显示文件修改日期！   
+	}
+	
+	error_page   500 502 503 504  /50x.html;
+	location = /50x.html {
+		root   html;
+	}
+}
+
+
+```

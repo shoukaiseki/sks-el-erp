@@ -19,5 +19,5 @@
 
 set -o nounset                              # Treat unset variables as an error
 npm run docs:build
-#tar zcvf /tmp/win/autumnErpDist.tar.gz dist/
+#tar zcvf /tmp/win/sksPluginElErp.tar.gz dist/
 

@@ -1,14 +1,15 @@
 import Vue from 'vue'
 import {
-    baseFormatOptionLabel,
+    baseFormatOptionLabel, CHANGE_BIT_FLAG,
     clearFormValidate, formatOssUrl,
-    isNullOrUndefined, safeGet, safeGetNullEmpty, safeGetStr,
+    isNullOrUndefined, mergeFromObject, safeGet, safeGetNullEmpty, safeGetStr,
     strIfEmpty,
     strIsEmpty,
     strLength
 } from "./lib/core";
 import {isExternal} from "./lib/validate";
 import {msgError, msgInfo, msgLoading, msgSuccess} from "./lib/modal";
+import {resetForm} from "./lib/ref";
 
 
 const sksUtils={
@@ -22,18 +23,25 @@ const sksUtils={
     safeGetStr,
     safeGetNullEmpty,
     formatOssUrl,
-}
+    mergeFromObject,
 
-const sksModal={
+    //modal
     msgError,
     msgSuccess,
     msgLoading,
     msgInfo,
+
+
+
+    //constants
+    CHANGE_BIT_FLAG,
 }
 
 Vue.prototype.clearFormValidate=clearFormValidate
+//ref
+Vue.prototype.resetForm=resetForm
 Vue.prototype.sksUtils=sksUtils
-Vue.prototype.sksModal=sksModal
+
 
 import SksButton from "./lib/ui/SksButton";
 Vue.component('SksButton', SksButton)
