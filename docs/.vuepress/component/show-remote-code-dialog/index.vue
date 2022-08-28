@@ -106,3 +106,13 @@ export default {
 <style scoped>
 
 </style>
+<!--
+
+            推荐
+            <ShowRemoteCodeDialog codeRawUrl="https://gitee.com/shoukaiseki/sks-plugin-el-erp/blob/master/docs/.vuepress/example/dialog/Dialog40.vue" button-label="查看对话框Dialog40代码"/>
+
+            <ShowRemoteCodeDialog codeRawUrl="/sks-plugin-el-erp/lib/core.js" button-label="core代码"/>-->
+
+            nginx目录不支持 .vuepress 目录的访问
+<!--        <ShowRemoteCodeDialog codeRawUrl="/sks-plugin-el-erp/docs/.vuepress/example/dialog/Dialog40.vue" button-label="对话框Dialog40代码"/>
+-->

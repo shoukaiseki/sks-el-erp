@@ -4,7 +4,7 @@ app: element  # (可选) 该 website 应用名称
 stage: pro # (可选) 用于区分环境信息
 
 inputs:
-  src: 
+  src:
     src: ./docs/.vuepress # 执行目录路径
     dist: ./docs/.vuepress/dist # 部署目录路劲
     index: index.html # 网站主页入口文件
