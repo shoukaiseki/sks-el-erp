@@ -5,7 +5,7 @@
          element-loading-spinner="el-icon-loading"
          element-loading-background="rgba(0, 0, 0, 0.8)"
     >
-        <el-button @click="showRemoteCode">{{buttonLabel}}</el-button>
+        <el-button type="info" @click="showRemoteCode">{{buttonLabel}}</el-button>
         <el-dialog :close-on-click-modal="true" :title="mainDialogInfo.title" :visible.sync="showDialog"
                    width="100%" append-to-body @close="closeDialog">
 
@@ -57,6 +57,14 @@ export default {
     },
     methods:{
         showRemoteCode(){
+            if (this.sksUtils.strIsEmpty(this.codeRawUrl)) {
+                this.sksUtils.msgError(`codeRawUrl 不能为空`)
+                return
+            }
+            if(this.codeRawUrl.startsWith("http")){
+                window.open(this.codeRawUrl, "_blank");
+                return
+            }
             this.show({
                 dialogInfo:{
                     title: '查看代码'
