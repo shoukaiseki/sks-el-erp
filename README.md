@@ -1,8 +1,14 @@
 # element用于erp的扩展
 
 # 发布新版本
+## 正式版
 ```shell
 npm publish
+```
+
+## 测试版
+```shell
+npm publish --tag beta
 ```
 
 ## 撤销发布包
