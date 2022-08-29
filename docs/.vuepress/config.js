@@ -1,4 +1,4 @@
-const plugins = require('./config/plugins');
+// const plugins = require('./config/plugins');
 const themeConfig = require('./config/theme');
 
 module.exports = {
@@ -20,6 +20,9 @@ module.exports = {
     ],
     plugins: [
         ['demo-container'],
+        // ['demo-container',{
+        //     component: 'DemoBlock'
+        // }],
         // activeHeaderLinksPlugin({
         //
         // })
@@ -30,5 +33,31 @@ module.exports = {
         }]
     ],
     themeConfig,
-    // markdown: {}
+    markdown: {},
+    locales: {
+        // 键名是该语言所属的子路径
+        // 作为特例，默认语言可以使用 '/' 作为其路径。
+        '/': {
+            lang: 'zh-CN', // 将会被设置为 <html> 的 lang 属性
+            title: 'VuePress',
+            description: 'Vue 驱动的静态网站生成器',
+            "demo-block": {
+                "hide-text": "隐藏代码",
+                "show-text": "显示代码",
+                "copy-text": "复制代码",
+                "copy-success": "复制成功"
+            }
+        },
+        '/en/': {
+            lang: 'en-US',
+            title: 'VuePress',
+            description: 'Vue-powered Static Site Generator',
+            "demo-block": {
+                "hide-text": "Hide",
+                "show-text": "Expand",
+                "copy-text": "Copy",
+                "copy-success": "Successful"
+            }
+        }
+    }
 }
