@@ -1,8 +1,21 @@
 import Vue from 'vue'
 import {
-    baseFormatOptionLabel, CHANGE_BIT_FLAG,
-    clearFormValidate, formatOssUrl,
-    isNullOrUndefined, mergeFromObject, safeGet, safeGetNullEmpty, safeGetStr,
+    addShowAllToFirst,
+    baseFormatOptionLabel,
+    CHANGE_BIT_FLAG,
+    clearFormValidate,
+    dictValueTypeToInteger, equalsObj,
+    findRowIndexInListFromAttrName,
+    formatOssUrl, ifNull,
+    isInArray,
+    isInvalid,
+    isNullOrUndefined,
+    mergeFromObject,
+    resetSksTableBefore,
+    safeGet,
+    safeGetNullEmpty,
+    safeGetStr,
+    setSksTableDataByPage,
     strIfEmpty,
     strIsEmpty,
     strLength
@@ -14,8 +27,10 @@ import {resetForm} from "./lib/ref";
 
 const sksUtils={
     isNullOrUndefined,
+    ifNull,
     strIsEmpty,
     strIfEmpty,
+    equalsObj,
     strLength,
     baseFormatOptionLabel,
     isExternal,
@@ -24,6 +39,15 @@ const sksUtils={
     safeGetNullEmpty,
     formatOssUrl,
     mergeFromObject,
+    isInArray,
+    findRowIndexInListFromAttrName,
+    isInvalid,
+    dictValueTypeToInteger,
+    addShowAllToFirst,
+
+    //sksTable
+    resetSksTableBefore,
+    setSksTableDataByPage,
 
     //modal
     msgError,
@@ -36,6 +60,7 @@ const sksUtils={
     //constants
     CHANGE_BIT_FLAG,
 }
+
 
 Vue.prototype.clearFormValidate=clearFormValidate
 //ref

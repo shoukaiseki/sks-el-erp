@@ -1,7 +1,7 @@
 ---
 home: true
 heroImage: 'https://cdn.jsdelivr.net/gh/qqlcx5/figure-bed@1.1/img/logo.jpg'
-heroText: Autumn项目
+heroText: Sks项目
 tagline: A magical vuepress-template
 actionText: 点击开始 →
 actionLink: /sksPluginElErp/10.介绍/01.translation

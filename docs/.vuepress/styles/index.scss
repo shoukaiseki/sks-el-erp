@@ -1,0 +1,35 @@
+@import './element-ui.scss';
+
+.el-table {
+  .el-table__header-wrapper, .el-table__fixed-header-wrapper {
+    th {
+      word-break: break-word;
+      background-color: #f8f8f9;
+      color: #515a6e;
+      height: 40px;
+      font-size: 13px;
+    }
+  }
+  .el-table__body-wrapper {
+    .el-button [class*="el-icon-"] + span {
+      margin-left: 1px;
+    }
+  }
+}
+
+.rowClass {
+  background-color: rgb(250, 195, 100);
+}
+
+/*//高亮点击的行*/
+.el-table__body tr.current-row>td {
+  //background: rgb(77, 195, 255, 0.5) !important;
+  background-color: #DCDCDC !important;
+  color: #000000;
+}
+/*//鼠标滑过时高亮行*/
+.el-table__body tr:hover>td{
+  //background: rgb(77, 195, 255, 0.2);
+  background-color: #d7dcdc !important;
+  //background: none;
+}

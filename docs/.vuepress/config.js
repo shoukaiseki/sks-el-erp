@@ -13,7 +13,7 @@ module.exports = {
         ['meta', { name: 'viewport', content: 'width=device-width,initial-scale=1,user-scalable=no' }],
         ['meta', {
             name: 'keywords',
-            content: 'Autumn框架,JavaScript,js,ES6,TypeScript,vue,python,css3,html5,Node,git,github,markdown'},
+            content: 'Sks框架,JavaScript,js,ES6,TypeScript,vue,python,css3,html5,Node,git,github,markdown'},
         ],
         ['meta', { name: 'themeBak-color', content: '#11a8cd' }], // 移动浏览器主题颜色
         // ['script', { async: 'async', src: 'https://hm.baidu.com/hm.js?662dade0b3fe9911e80442e86935e233'}],
@@ -59,5 +59,9 @@ module.exports = {
                 "copy-success": "Successful"
             }
         }
-    }
+    },
+    sass: { indentedSyntax: true },
+    scss: {
+        includePaths: ["./styles/index.scss", "./styles/element-variables.scss"]
+    },
 }
