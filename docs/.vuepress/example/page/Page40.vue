@@ -30,8 +30,7 @@
 </template>
 
 <script>
-
-
+import 'element-ui/lib/theme-chalk/index.css';
 
 import {sksPageMixin} from "/lib/sks-page";
 import {sksMockPageMixin} from "/lib/sks-mock";
@@ -133,4 +132,19 @@ export default {
     //background: none;
 }
 
+.el-table__header-wrapper>table {
+    border-collapse: collapse;
+    /* margin: 1rem 0; */
+    margin: 0px;
+    display: block;
+    overflow-x: auto;
+}
+
+.el-table__body-wrapper>table {
+    border-collapse: collapse;
+    /* margin: 1rem 0; */
+     margin: 0px;
+    display: block;
+    overflow-x: auto;
+}
 </style>

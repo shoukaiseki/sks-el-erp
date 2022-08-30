@@ -12,25 +12,16 @@ export default async ({
   Vue
 }) => {
   if (typeof process === 'undefined') {
-
-    /**
-     * If you don't want to use mock-server
-     * you want to use MockJs for mock api
-     * you can execute: mockXHR()
-     *
-     * Currently MockJs will be used in the production environment,
-     * please remove it before going online! ! !
-     */
     Element.Table.props.border={
       default: true,
       type: Boolean
     }
     Vue.use(Element,{
-      // set element-ui default size
       size: "mini"
     })
   }
 }
+Vue.config.productionTip = false;
 
 Vue.prototype.checkRole=()=>{
   return true
