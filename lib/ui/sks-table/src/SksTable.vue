@@ -26,7 +26,7 @@
         <!--        :gutter="10"-->
         <el-row v-if="visibleTop" :gutter="10" class="mb8 ml10">
             <slot name="top"></slot>
-            <right-toolbar
+            <sks-right-toolbar
                 :mainTable="mainTable"
                 :showRefreshButton="showRefreshButton"
                 :showTablePropName.sync="mainTable.showTablePropName"
@@ -36,7 +36,7 @@
                 <template slot="prefix">
                     <slot name="topPrefix"></slot>
                 </template>
-            </right-toolbar>
+            </sks-right-toolbar>
         </el-row>
         <slot name="topRowAfter"></slot>
         <!--        show-summary-->

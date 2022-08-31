@@ -81,11 +81,13 @@ export default {
                         prop:'personId',
                         label: '人员ID',
                         htmlType: '',
+                        visible: true,
                     },
                     {
                         prop:'description',
                         label: '描述',
                         htmlType: '',
+                        visible: true,
                     },
                 ],
 

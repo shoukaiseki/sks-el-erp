@@ -20,6 +20,7 @@ import {
     strIsEmpty,
     strLength
 } from "./lib/core";
+import './lib/style/sks-main.css'
 import {isExternal} from "./lib/validate";
 import {msgError, msgInfo, msgLoading, msgSuccess} from "./lib/modal";
 import {resetForm} from "./lib/ref";
@@ -86,7 +87,7 @@ import SksDateYmdRange from "./lib/ui/sks-date-ymd-range/index.vue";
 import SksImageUseImgUrl from './lib/ui/sks-image-use-img-url/index.vue'
 import SksTablePropTable from './lib/ui/core/sks-table-prop-table.vue'
 import SksDictLabelTag from './lib/ui/sks-dict-label-tag/index.vue'
-import RightToolbar from './lib/ui/sks-right-toolbar/index.vue'
+import SksRightToolbar from './lib/ui/sks-right-toolbar/index.js'
 import SksTable from './lib/ui/sks-table/index.js'
 import SksPagination from './lib/ui/sks-pagination/index.js'
 
@@ -96,7 +97,7 @@ const components = [
     SksImageUseImgUrl,
     SksTablePropTable,
     SksDictLabelTag,
-    RightToolbar,
+    SksRightToolbar,
     SksTable,
     SksPagination,
 ]
@@ -121,7 +122,7 @@ export default {
     SksImageUseImgUrl,
     SksTablePropTable,
     SksDictLabelTag,
-    RightToolbar,
+    SksRightToolbar,
     SksTable,
     SksPagination,
 }

@@ -24,7 +24,7 @@
 <script>
 
 export default {
-    name: "RightToolbar",
+    name: "SksRightToolbar",
     props: {
         mainTable:[Object],
         showRefreshButton:{
