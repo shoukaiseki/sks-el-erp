@@ -10,7 +10,7 @@ import {
     isInArray,
     isInvalid,
     isNullOrUndefined,
-    mergeFromObject,
+    mergeFromObject, notNullAndNotUndefined, parseTime,
     resetSksTableBefore,
     safeGet,
     safeGetNullEmpty,
@@ -23,9 +23,14 @@ import {
 import {isExternal} from "./lib/validate";
 import {msgError, msgInfo, msgLoading, msgSuccess} from "./lib/modal";
 import {resetForm} from "./lib/ref";
+import {absNumber, negateNumber} from "./lib/sks-number-utils";
+import {sksConfig} from "./lib/sksConfig";
+import {rowStyleElTable} from "./lib/sks-app-utils";
 
 
 const sksUtils={
+    parseTime,
+    notNullAndNotUndefined,
     isNullOrUndefined,
     ifNull,
     strIsEmpty,
@@ -45,9 +50,14 @@ const sksUtils={
     dictValueTypeToInteger,
     addShowAllToFirst,
 
+    //numberUtils
+    negateNumber,
+    absNumber,
+
     //sksTable
     resetSksTableBefore,
     setSksTableDataByPage,
+    rowStyleElTable,
 
     //modal
     msgError,
@@ -65,10 +75,53 @@ const sksUtils={
 Vue.prototype.clearFormValidate=clearFormValidate
 //ref
 Vue.prototype.resetForm=resetForm
+
 Vue.prototype.sksUtils=sksUtils
 
+//配置信息,基础配置/缓存配置
+Vue.prototype.sksConfig=sksConfig
 
-import SksButton from "./lib/ui/SksButton";
-Vue.component('SksButton', SksButton)
-import SksDateYmdRange from "./lib/ui/SksDateYmdRange";
-Vue.component('SksDateYmdRange', SksDateYmdRange)
+import SksButton from "./lib/ui/sks-button/index.vue";
+import SksDateYmdRange from "./lib/ui/sks-date-ymd-range/index.vue";
+import SksImageUseImgUrl from './lib/ui/sks-image-use-img-url/index.vue'
+import SksTablePropTable from './lib/ui/core/sks-table-prop-table.vue'
+import SksDictLabelTag from './lib/ui/sks-dict-label-tag/index.vue'
+import RightToolbar from './lib/ui/sks-right-toolbar/index.vue'
+import SksTable from './lib/ui/sks-table/index.js'
+import SksPagination from './lib/ui/sks-pagination/index.js'
+
+const components = [
+    SksButton,
+    SksDateYmdRange,
+    SksImageUseImgUrl,
+    SksTablePropTable,
+    SksDictLabelTag,
+    RightToolbar,
+    SksTable,
+    SksPagination,
+]
+
+
+const install = function(Vue, opts = {}) {
+    components.forEach(component => {
+        Vue.component(component.name, component);
+    });
+}
+
+/* istanbul ignore if */
+if (typeof window !== 'undefined' && window.Vue) {
+    install(window.Vue);
+}
+
+export default {
+    version: '2.15.3',
+    install,
+    SksButton,
+    SksDateYmdRange,
+    SksImageUseImgUrl,
+    SksTablePropTable,
+    SksDictLabelTag,
+    RightToolbar,
+    SksTable,
+    SksPagination,
+}

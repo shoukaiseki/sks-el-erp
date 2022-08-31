@@ -1,6 +1,6 @@
 import Element from 'element-ui';
 import 'element-ui/lib/theme-chalk/index.css';
-import '/index.js'
+import SksUI from '/index.js'
 import Vue from "vue";
 
 //在config.js中导入
@@ -19,13 +19,17 @@ export default async ({
     Vue.use(Element,{
       size: "mini"
     })
+
+    Vue.use(SksUI, {
+    })
   }
 }
 Vue.config.productionTip = false;
-
-Vue.prototype.checkRole=()=>{
-  return true
+if(Vue.prototype.sksConfig){
+  Vue.prototype.sksConfig.isAdmin=true
+  Vue.prototype.sksConfig.isSystem=true
 }
+
 
 import ShowRemoteCodeDialog from './component/show-remote-code-dialog'
 Vue.component('ShowRemoteCodeDialog',ShowRemoteCodeDialog)
@@ -34,3 +38,5 @@ import Dialog40 from "./example/dialog/Dialog40";
 Vue.component("Dialog40",Dialog40)
 import Page40 from "./example/page/Page40";
 Vue.component('Page40',Page40)
+import Page50 from "./example/page/Page50";
+Vue.component('Page50',Page50)

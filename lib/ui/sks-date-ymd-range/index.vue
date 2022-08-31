@@ -13,7 +13,7 @@
 </template>
 
 <script>
-import {isNullOrUndefined, strIsEmpty} from "../core";
+import {isNullOrUndefined, strIsEmpty} from "../../core";
 
 export default {
     name: "SksDateYmdRange",

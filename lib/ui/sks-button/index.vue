@@ -17,7 +17,7 @@
 </template>
 
 <script>
-import { strIsEmpty,arrayIsEmpty,isNullOrUndefined } from '../core.js'
+import { strIsEmpty,arrayIsEmpty,isNullOrUndefined } from '../../core.js'
 
 export default {
     inject: {

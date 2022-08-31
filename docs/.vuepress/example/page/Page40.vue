@@ -34,7 +34,6 @@ import 'element-ui/lib/theme-chalk/index.css';
 
 import {sksPageMixin} from "/lib/sks-page";
 import {sksMockPageMixin} from "/lib/sks-mock";
-import {rowStyleElTable} from "../../../../lib/sks-app-utils";
 export default {
     name: "Page40",
     mixins: [
@@ -48,7 +47,9 @@ export default {
         };
     },
     methods: {
-        rowStyleElTable,
+        rowStyleElTable(params){
+           this.sksUtils.rowStyleElTable(params)
+        },
         initMockParam(){
             return {
                 'list|100':[{
