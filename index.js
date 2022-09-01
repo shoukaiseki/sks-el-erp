@@ -88,7 +88,7 @@ Vue.prototype.sksConfig=sksConfig
 
 import SksButton from "./lib/ui/sks-button/index.vue";
 import SksDateYmdRange from "./lib/ui/sks-date-ymd-range/index.vue";
-import SksImageUseImgUrl from './lib/ui/sks-image-use-img-url/index.vue'
+import SksImageUseImgUrl from './lib/ui/sks-image-use-img-url/index.js'
 import SksTablePropTable from './lib/ui/core/sks-table-prop-table.vue'
 import SksDictLabelTag from './lib/ui/sks-dict-label-tag/index.vue'
 import SksRightToolbar from './lib/ui/sks-right-toolbar/index.js'

@@ -11,7 +11,7 @@
 import {formatOssUrl} from "/lib/core";
 
 export default {
-    name: "sksImageUseImgUrl",
+    name: "SksImageUseImgUrl",
     props:{
         value: [String],
         imageStyle:{
