@@ -93,7 +93,7 @@
                                 </template>
                                 <template v-else-if="item.htmlType=='dictFormatObject'">
                                     <!--                                    <div :class="safeGet(scope.row,`${item.prop}.cssClass`)">{{sksUtils.safeGet(scope.row,`${item.prop}.dictLabel`)}}</div>-->
-                                    <sksDictLabelTag :dict-data="sksUtils.safeGet(scope.row,`${item.prop}`)"></sksDictLabelTag>
+                                    <SksDictLabelTag :dict-data="sksUtils.safeGet(scope.row,`${item.prop}`)"></SksDictLabelTag>
                                 </template>
                                 <template v-else-if="item.htmlType=='no0InfoYes1Danger'">
                                     <el-tag type="danger" v-if="sksUtils.safeGet(scope.row,item.prop)==1">

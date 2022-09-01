@@ -4,7 +4,7 @@
 
 <script>
 export default {
-    name: "sksDictLabelTag",
+    name: "SksDictLabelTag",
     props:{
         dictData: {
             type: Object,

@@ -2,3 +2,12 @@
     position: relative;
     float: right;
 }
+/*字体颜色*/
+.dict-text-color-red {
+    color: red;
+}
+
+.dict-text-color-green {
+    color: green;
+}
+

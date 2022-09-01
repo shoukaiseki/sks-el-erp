@@ -2,6 +2,7 @@ import Vue from 'vue'
 import {
     addShowAllToFirst,
     baseFormatOptionLabel,
+    DICT_DATA_CSS_CLASS,
     CHANGE_BIT_FLAG,
     clearFormValidate,
     dictValueTypeToInteger, equalsObj,
@@ -74,6 +75,7 @@ const sksUtils={
 
     //constants
     CHANGE_BIT_FLAG,
+    DICT_DATA_CSS_CLASS,
 }
 
 
@@ -90,7 +92,7 @@ import SksButton from "./lib/ui/sks-button/index.vue";
 import SksDateYmdRange from "./lib/ui/sks-date-ymd-range/index.vue";
 import SksImageUseImgUrl from './lib/ui/sks-image-use-img-url/index.js'
 import SksTablePropTable from './lib/ui/core/sks-table-prop-table.vue'
-import SksDictLabelTag from './lib/ui/sks-dict-label-tag/index.vue'
+import SksDictLabelTag from './lib/ui/sks-dict-label-tag/index.js'
 import SksRightToolbar from './lib/ui/sks-right-toolbar/index.js'
 import SksTable from './lib/ui/sks-table/index.js'
 import SksPagination from './lib/ui/sks-pagination/index.js'

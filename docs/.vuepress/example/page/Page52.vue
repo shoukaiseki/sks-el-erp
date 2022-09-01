@@ -21,6 +21,7 @@ import 'element-ui/lib/theme-chalk/index.css';
 
 import {sksPageMixin} from "/lib/sks-page";
 import {sksMockPageMixin} from "/lib/sks-mock";
+import {DICT_DATA_CSS_CLASS} from "../../../../lib/core";
 export default {
     name: "Page52",
     mixins: [
@@ -48,6 +49,16 @@ export default {
                         'https://guanjia.qq.com/assets/images/v15/logo.png',
                     ],
                     'status|0-1':1,
+                    'dictObject|1':[
+                        {dictValue: 1,dictLabel: '默认(无class)',cssClass:this.sksUtils.DICT_DATA_CSS_CLASS.dictTextColorGreen},
+                        {dictValue: 2,dictLabel: '字体红色',cssClass:this.sksUtils.DICT_DATA_CSS_CLASS.DEFAULT},
+                        {dictValue: 3,dictLabel: '字体绿色',cssClass:this.sksUtils.DICT_DATA_CSS_CLASS.dictTextColorRed},
+                        {dictValue: 4,dictLabel: '蓝色',cssClass:this.sksUtils.DICT_DATA_CSS_CLASS.dictTextTagPrimary},
+                        {dictValue: 5,dictLabel: '绿色',cssClass:this.sksUtils.DICT_DATA_CSS_CLASS.dictTextTagSuccess},
+                        {dictValue: 6,dictLabel: '红色',cssClass:this.sksUtils.DICT_DATA_CSS_CLASS.dictTextTagDanger},
+                        {dictValue: 7,dictLabel: '黄色',cssClass:this.sksUtils.DICT_DATA_CSS_CLASS.dictTextTagWarning},
+                        {dictValue: 8,dictLabel: '灰色',cssClass:this.sksUtils.DICT_DATA_CSS_CLASS.dictTextTagInfo},
+                    ]
                 }],
                 total: 100,
             }
@@ -100,6 +111,11 @@ export default {
                             prop:'status',
                             label: 'status0否1是[htmlType=no0InfoYes1Danger]',
                             htmlType: 'no0InfoYes1Danger',
+                        },
+                        {
+                            prop:'dictObject',
+                            label: '字典对象[htmlType=dictFormatObject]',
+                            htmlType: 'dictFormatObject',
                         },
 
 
