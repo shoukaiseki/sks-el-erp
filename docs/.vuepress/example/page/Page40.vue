@@ -19,10 +19,11 @@
             :element-loading-text="mainTable.elementLoadingText"
             :default-expand-all="mainTable.defaultExpandAll"
         >
-                <el-table-column type="selection" width="55" align="center" />
-                <el-table-column type="index" label="序号" align="center"/>
-                <el-table-column  label="人员ID" prop="personId" align="center"   />
-                <el-table-column  label="描述" prop="description" align="center"   />
+            <el-table-column type="selection" width="55" align="center" />
+            <el-table-column type="index" label="序号" align="center"/>
+            <el-table-column  label="人员ID" prop="personId" align="center"   />
+            <el-table-column  label="描述" prop="description" align="center"   />
+            <el-table-column  label="年龄" prop="age" align="center"   />
         </el-table>
 
 
@@ -48,7 +49,7 @@ export default {
     },
     methods: {
         rowStyleElTable(params){
-           this.sksUtils.rowStyleElTable(params)
+            this.sksUtils.rowStyleElTable(params)
         },
         initMockParam(){
             return {
@@ -122,15 +123,15 @@ export default {
 <style>
 /*//高亮点击的行*/
 .el-table__body tr.current-row>td {
-    //background: rgb(77, 195, 255, 0.5) !important;
+//background: rgb(77, 195, 255, 0.5) !important;
     background-color: #DCDCDC !important;
     color: #000000;
 }
 /*//鼠标滑过时高亮行*/
 .el-table__body tr:hover>td{
-    //background: rgb(77, 195, 255, 0.2);
+//background: rgb(77, 195, 255, 0.2);
     background-color: #d7dcdc !important;
-    //background: none;
+//background: none;
 }
 
 .el-table__header-wrapper>table {
@@ -144,7 +145,7 @@ export default {
 .el-table__body-wrapper>table {
     border-collapse: collapse;
     /* margin: 1rem 0; */
-     margin: 0px;
+    margin: 0px;
     display: block;
     overflow-x: auto;
 }

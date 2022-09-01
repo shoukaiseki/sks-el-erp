@@ -20,6 +20,7 @@ import {
     strIsEmpty,
     strLength
 } from "./lib/core";
+import {newTableColumnList} from "./lib/sks-model-utils";
 import './lib/style/sks-main.css'
 import {isExternal} from "./lib/validate";
 import {msgError, msgInfo, msgLoading, msgSuccess} from "./lib/modal";
@@ -50,6 +51,9 @@ const sksUtils={
     isInvalid,
     dictValueTypeToInteger,
     addShowAllToFirst,
+
+    //modelUtils
+    newTableColumnList,
 
     //numberUtils
     negateNumber,

@@ -171,7 +171,8 @@ import {
     resetMainTableQueryParamsByTabsFilterValue,
     rowStyleElTable
 } from "../../../sks-app-utils";
-import {mergeFromObject, newSksDialogInfo} from "../../../core";
+import {mergeFromObject} from "../../../core";
+import {newSksDialogInfo} from "../../../sks-model-utils";
 
 
 export default {

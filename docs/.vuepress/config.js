@@ -39,7 +39,7 @@ module.exports = {
         // 作为特例，默认语言可以使用 '/' 作为其路径。
         '/': {
             lang: 'zh-CN', // 将会被设置为 <html> 的 lang 属性
-            title: 'VuePress',
+            title: 'sksPluginElErp',
             description: 'Vue 驱动的静态网站生成器',
             "demo-block": {
                 "hide-text": "隐藏代码",
@@ -50,7 +50,7 @@ module.exports = {
         },
         '/en/': {
             lang: 'en-US',
-            title: 'VuePress',
+            title: 'sksPluginElErp',
             description: 'Vue-powered Static Site Generator',
             "demo-block": {
                 "hide-text": "Hide",

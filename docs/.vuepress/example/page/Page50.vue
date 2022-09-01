@@ -57,7 +57,7 @@ export default {
                 'list|100':[{
                     personId: '@id',
                     description: '@cname',
-                    'age|20-30': 23,
+                    'age|-30-30': 23,
                     'job|1': ['前端工程师', '后端工程师', 'UI工程师', '需求工程师'],
                     remark: '@ctitle(2,4)'
                 }],
@@ -71,25 +71,26 @@ export default {
                 uniqueId: 'personId',
 
                 //应用名称,根据改名称查询列配置信息
-                sksAppName: 'page40',
+                sksAppName: 'page50',
 
                 //使用 tableColumnList 渲染
                 tableColumnListEnable: true,
                 //表列 会根据 sksAppName 自动查询后台配置
-                tableColumnList: [
-                    {
-                        prop:'personId',
-                        label: '人员ID',
-                        htmlType: '',
-                        visible: true,
-                    },
-                    {
-                        prop:'description',
-                        label: '描述',
-                        htmlType: '',
-                        visible: true,
-                    },
-                ],
+                tableColumnList:
+                    this.sksUtils.newTableColumnList([
+                            {
+                                prop:'personId',
+                                label: '人员ID',
+                            },
+                            {
+                                prop:'description',
+                                label: '描述',
+                            },
+                            {
+                                prop:'age',
+                                label: '年龄',
+                            },
+                        ]),
 
                 queryParamsColumnListEnable: false,
                 //搜索字段 会根据 sksAppName 自动查询后台配置
