@@ -1,17 +1,21 @@
 {
     "name": "sks-plugin-el-erp",
-    "version": "1.0.3",
+    "version": "1.0.4-beta.6",
     "description": "用于erp的element扩展",
     "main": "index.js",
     "author": "shoukaiseki",
     "scripts": {
         "test": "echo \"Error: no test specified\" && exit 1",
+        "css:build": "sass --watch lib/style-sass/:lib/style/",
         "dev": "vuepress dev docs --port 28088",
         "docs:dev": "vuepress dev docs --port 28088 --temp .temp",
         "docs:build": "vuepress build docs"
     },
     "license": "MIT",
     "devDependencies": {
+        "node-scss": "7.0.3",
+        "sass": "1.32.13",
+        "sass-loader": "10.1.1",
         "@vue/component-compiler-utils": "3.3.0",
         "@vuepress/markdown": "1.9.7",
         "@vuepress/plugin-active-header-links": "2.0.0-beta.36",
@@ -29,6 +33,7 @@
         "vuepress-plugin-demo-container": "0.2.0"
     },
     "dependencies": {
-        "sortablejs": "^1.15.0"
+        "babel-cli": "^6.26.0",
+        "sortablejs": "1.15.0"
     }
 }

@@ -23,6 +23,7 @@ import {
 } from "./lib/core";
 import {newTableColumnList} from "./lib/sks-model-utils";
 import './lib/style/sks-main.css'
+import './lib/style/element-ui.css'
 import {isExternal} from "./lib/validate";
 import {msgError, msgInfo, msgLoading, msgSuccess} from "./lib/modal";
 import {resetForm} from "./lib/ref";

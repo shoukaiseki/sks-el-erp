@@ -7,8 +7,20 @@ npm publish
 ```
 
 ## 测试版
+
+```json
+{
+  "version": "1.0.4-beta.2",
+  "package.json": "发布时文件中的版本号,下个测试版最后面的版本号+1,例如 1.0.4-beta.3"
+}
+```
+### 发布测试版
 ```shell
-npm publish --tag beta
+npm publish --tag beta1
+```
+### 按照测试版
+```shell
+npm install sks-plugin-el-erp@beta1
 ```
 
 ## 撤销发布包

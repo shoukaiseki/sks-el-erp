@@ -62,6 +62,9 @@ module.exports = {
     },
     sass: { indentedSyntax: true },
     scss: {
-        includePaths: ["./styles/index.scss", "./styles/element-variables.scss"]
+        includePaths: [
+            "./styles/index.scss",
+            "./styles/element-variables.scss",
+        ]
     },
 }

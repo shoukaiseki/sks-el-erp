@@ -8,7 +8,7 @@
 </template>
 
 <script>
-import {formatOssUrl} from "/lib/core";
+import {formatOssUrl} from "../../../core.js";
 
 export default {
     name: "SksImageUseImgUrl",

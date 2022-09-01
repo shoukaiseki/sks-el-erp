@@ -16,7 +16,7 @@
 
 <script>
 
-import { scrollTo } from '/lib/scroll-to'
+import { scrollTo } from '../../../scroll-to'
 
 export default {
     name: 'SksPagination',

@@ -1,0 +1,56 @@
+.dict-text-tag-basic, .dict-text-tag-info, .dict-text-tag-warning, .dict-text-tag-danger, .dict-text-tag-success, .dict-text-tag-primary {
+  background-color: #e8f4ff;
+  border-color: #d1e9ff;
+  color: #1890ff;
+  display: inline-block;
+  height: 32px;
+  padding: 0 10px;
+  line-height: 30px;
+  font-size: 12px;
+  color: #1890ff;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 4px;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  white-space: nowrap;
+  margin-right: 0px;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 4px;
+  height: 20px;
+  padding: 0 5px;
+  line-height: 19px;
+}
+
+.dict-text-tag-primary {
+  background-color: #e8f4ff;
+  border-color: #d1e9ff;
+  color: #1890ff;
+}
+
+.dict-text-tag-success {
+  background-color: #e7faf0;
+  border-color: #d0f5e0;
+  color: #13ce66;
+}
+
+.dict-text-tag-danger {
+  background-color: #ffeded;
+  border-color: #ffdbdb;
+  color: #ff4949;
+}
+
+.dict-text-tag-warning {
+  background-color: #fff8e6;
+  border-color: #fff1cc;
+  color: #ffba00;
+}
+
+.dict-text-tag-info {
+  background-color: #f4f4f5;
+  border-color: #e9e9eb;
+  color: #909399;
+}
+
+/*# sourceMappingURL=element-ui.css.map */
