@@ -2,6 +2,7 @@ import Element from 'element-ui';
 import 'element-ui/lib/theme-chalk/index.css';
 import SksUI from '/index.js'
 import Vue from "vue";
+import {mockRequest} from "./mockData";
 
 //在config.js中导入
 // import './styles/element-variables.scss'
@@ -21,6 +22,7 @@ export default async ({
     })
 
     Vue.use(SksUI, {
+      request: mockRequest,
     })
   }
 }

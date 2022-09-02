@@ -3,8 +3,8 @@
     <div class="top-right-btn">
         <el-row>
             <slot name="prefix"></slot>
-<!--            <el-tooltip v-if="sksConfig.isManageMode&&showJumpToEditAutumnAppConfig" class="item" effect="dark" content="配置表结构" placement="top">-->
-<!--                <el-button :disabled="false" size="mini" circle icon="el-icon-s-tools" @click="jumpToEditAutumnAppConfig" />-->
+<!--            <el-tooltip v-if="sksConfig.isManageMode&&showJumpToEditSksAppConfig" class="item" effect="dark" content="配置表结构" placement="top">-->
+<!--                <el-button :disabled="false" size="mini" circle icon="el-icon-s-tools" @click="jumpToEditSksAppConfig" />-->
 <!--            </el-tooltip>-->
             <el-tooltip v-if="showSearchButton" class="item" effect="dark" :content="showSearch ? '隐藏搜索' : '显示搜索'" placement="top">
                 <el-button :disabled="false"  size="mini" circle icon="el-icon-search" @click="toggleSearch()" />
@@ -55,14 +55,14 @@ export default {
     },
     data(){
         return {
-            showJumpToEditAutumnAppConfig: false,
+            showJumpToEditSksAppConfig: false,
 
         }
     },
     watch:{
         mainTable:{
             handler(val){
-                this.showJumpToEditAutumnAppConfig=this.mainTable?.mainAutumnApp?true:false
+                this.showJumpToEditSksAppConfig=this.mainTable?.mainSksApp?true:false
             },
             immediate: true,
             deep: true,
@@ -89,9 +89,9 @@ export default {
                 this.$emit("update:showTable", true);
             },100)
         },
-        // jumpToEditAutumnAppConfig(){
-        //     if(this.mainTable?.mainAutumnApp?.autumnAppId){
-        //         this.jumpAutumnAppConfig(this.mainTable.mainAutumnApp.autumnAppId)
+        // jumpToEditSksAppConfig(){
+        //     if(this.mainTable?.mainSksApp?.sksAppId){
+        //         this.jumpSksAppConfig(this.mainTable.mainSksApp.sksAppId)
         //     }
         // },
     },

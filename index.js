@@ -19,7 +19,7 @@ import {
     setSksTableDataByPage,
     strIfEmpty,
     strIsEmpty,
-    strLength
+    strLength, generateUUID, initListVueVirtualUUID
 } from "./lib/core";
 import {newTableColumnList} from "./lib/sks-model-utils";
 import './lib/style/sks-main.css'
@@ -28,7 +28,7 @@ import {isExternal} from "./lib/validate";
 import {msgError, msgInfo, msgLoading, msgSuccess} from "./lib/modal";
 import {resetForm} from "./lib/ref";
 import {absNumber, negateNumber} from "./lib/sks-number-utils";
-import {sksConfig} from "./lib/sksConfig";
+import {request, sksConfig} from "./lib/sksConfig";
 import {rowStyleElTable} from "./lib/sks-app-utils";
 
 
@@ -65,6 +65,8 @@ const sksUtils={
     resetSksTableBefore,
     setSksTableDataByPage,
     rowStyleElTable,
+    generateUUID,
+    initListVueVirtualUUID,
 
     //modal
     msgError,
@@ -97,6 +99,7 @@ import SksDictLabelTag from './lib/ui/sks-dict-label-tag/index.js'
 import SksRightToolbar from './lib/ui/sks-right-toolbar/index.js'
 import SksTable from './lib/ui/sks-table/index.js'
 import SksPagination from './lib/ui/sks-pagination/index.js'
+import SksSelectSingleByLookupController from './lib/ui/sks-select-single-by-lookup-controller/index.js'
 
 const components = [
     SksButton,
@@ -107,6 +110,7 @@ const components = [
     SksRightToolbar,
     SksTable,
     SksPagination,
+    SksSelectSingleByLookupController,
 ]
 
 
@@ -114,6 +118,9 @@ const install = function(Vue, opts = {}) {
     components.forEach(component => {
         Vue.component(component.name, component);
     });
+    Vue.prototype.$SKS_PLUGIN_EL_ERP = {
+        request: opts.request||request
+    };
 }
 
 /* istanbul ignore if */
@@ -132,4 +139,5 @@ export default {
     SksRightToolbar,
     SksTable,
     SksPagination,
+    SksSelectSingleByLookupController,
 }

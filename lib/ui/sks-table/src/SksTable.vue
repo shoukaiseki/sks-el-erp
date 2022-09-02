@@ -5,6 +5,7 @@
             <el-col :span="24">
                 <el-tabs class="deleteBorder" @tab-click="handleChangeTabsFilterValueChange()" v-model="mainTable.tabsFilterValue">
                     <el-tab-pane v-for="(item, index) in mainTable.tabsFilterOptionList"
+                                 :key="`${item.dictValue}`"
                                  :disabled="mainTable.loading"
                                  :label="item.dictLabel"
                                  :name="''+item.dictValue">
@@ -62,7 +63,7 @@
                 <!--        </el-table-column>-->
                 <!--        动态列,列显示错位,官方建议增加一个 width为1的列-->
                 <!--        <el-table-column width="1"></el-table-column>-->
-                <template v-for="(item,itemIndex) in mainTable.tableColumnList">
+                <template v-for="(item,itemIndex) in mainTable.tableColumnList" :key="sksUtils.generateUUID()">
                     <template v-if="sksUtils.strIsEmpty(item.slot)" >
                         <!--                    当表格列项动态显示时，多次刷新，造成渲染时出现列项错乱现象
                                             加上 key="itemIndex"

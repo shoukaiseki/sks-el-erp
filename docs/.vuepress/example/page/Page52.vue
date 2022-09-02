@@ -19,9 +19,8 @@
 <script>
 import 'element-ui/lib/theme-chalk/index.css';
 
-import {sksPageMixin} from "/lib/sks-page";
-import {sksMockPageMixin} from "/lib/sks-mock";
-import {DICT_DATA_CSS_CLASS} from "../../../../lib/core";
+import {sksPageMixin} from "../../../../lib/sks-page";
+import {sksMockPageMixin} from "../../../../lib/sks-mock";
 export default {
     name: "Page52",
     mixins: [
