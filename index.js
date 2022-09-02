@@ -100,6 +100,7 @@ import SksRightToolbar from './lib/ui/sks-right-toolbar/index.js'
 import SksTable from './lib/ui/sks-table/index.js'
 import SksPagination from './lib/ui/sks-pagination/index.js'
 import SksSelectSingleByLookupController from './lib/ui/sks-select-single-by-lookup-controller/index.js'
+import SksSelectMultipleByLookupService from "./lib/ui/sks-select-multiple-by-lookup-controller/index.js";
 
 const components = [
     SksButton,
@@ -111,6 +112,7 @@ const components = [
     SksTable,
     SksPagination,
     SksSelectSingleByLookupController,
+    SksSelectMultipleByLookupService,
 ]
 
 
@@ -140,4 +142,5 @@ export default {
     SksTable,
     SksPagination,
     SksSelectSingleByLookupController,
+    SksSelectMultipleByLookupService,
 }
