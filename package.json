@@ -1,6 +1,6 @@
 {
     "name": "sks-plugin-el-erp",
-    "version": "1.0.4-beta.22",
+    "version": "1.0.4-beta.23",
     "description": "用于erp的element扩展",
     "main": "index.js",
     "author": "shoukaiseki",

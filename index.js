@@ -5,7 +5,7 @@ import {
     DICT_DATA_CSS_CLASS,
     CHANGE_BIT_FLAG,
     clearFormValidate,
-    dictValueTypeToInteger, equalsObj,
+    equalsObj,
     findRowIndexInListFromAttrName,
     formatOssUrl, ifNull,
     isInArray,
@@ -19,7 +19,7 @@ import {
     setSksTableDataByPage,
     strIfEmpty,
     strIsEmpty,
-    strLength, generateUUID, initListVueVirtualUUID, genRowVueVirtualUUID, deepCopy
+    strLength, generateUUID, initListVueVirtualUUID, genRowVueVirtualUUID, deepCopy, dictValueTypeToInteger
 } from "./lib/core";
 import {newTableColumnList} from "./lib/sks-model-utils";
 import './lib/style/sks-main.css'
