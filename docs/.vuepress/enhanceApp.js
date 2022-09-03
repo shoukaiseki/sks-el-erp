@@ -46,3 +46,7 @@ import Page51 from "./example/page/Page51";
 Vue.component('Page51',Page51)
 import Page52 from "./example/page/Page52";
 Vue.component('Page52',Page52)
+
+
+import Page4030a from "./example/page/Page4030a";
+Vue.component('Page4030a',Page4030a)

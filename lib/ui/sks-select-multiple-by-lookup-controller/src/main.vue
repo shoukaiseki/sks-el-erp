@@ -228,7 +228,7 @@ export default {
         }
     },
     mounted() {
-        //console.log("autumnSelect mounted")
+        //console.log("sksSelect mounted")
         // if(!this.lookupDomainTable.loading){
         //     this.lookupList()
         // }
@@ -239,7 +239,7 @@ export default {
             if(e&&this.visibleChangeLookup){
                 this.lookupList();
             }
-            // console.log("autumnSelect handleVisibleChange",e)
+            // console.log("sksSelect handleVisibleChange",e)
         },
         lookupList(lookupSearchValueListCustomize,queryDisable=this.queryDisable){
             if(this.queryDisable){
@@ -268,10 +268,10 @@ export default {
                 //这里暂不考虑使用远程搜索每页限制,因为远程搜索时还要考虑原记录ID在当前页不存在时的情况
                 pageSize: this.remote?50:0xffff,
             })
-            if(isNullOrUndefined(queryParams.autumnParams)){
-                queryParams.autumnParams={}
+            if(isNullOrUndefined(queryParams.sksParams)){
+                queryParams.sksParams={}
             }
-            queryParams.autumnParams.lookupSearchValueListCustomize= lookupSearchValueListCustomize
+            queryParams.sksParams.lookupSearchValueListCustomize= lookupSearchValueListCustomize
             this.$SKS_PLUGIN_EL_ERP.request({
                 url: this.requestUrl,
                 headers: {

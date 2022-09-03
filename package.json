@@ -1,6 +1,6 @@
 {
     "name": "sks-plugin-el-erp",
-    "version": "1.0.4-beta.9",
+    "version": "1.0.4-beta.20",
     "description": "用于erp的element扩展",
     "main": "index.js",
     "author": "shoukaiseki",
@@ -25,7 +25,7 @@
         "element-ui": "2.15.3",
         "highlight.js": "9.18.5",
         "markdown-it": "12.3.2",
-        "mockjs": "^1.1.0",
+        "mockjs": "1.1.0",
         "vue": "2.7.10",
         "vue-router": "3.5.3",
         "vue-template-compiler": "2.7.10",

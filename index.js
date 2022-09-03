@@ -19,7 +19,7 @@ import {
     setSksTableDataByPage,
     strIfEmpty,
     strIsEmpty,
-    strLength, generateUUID, initListVueVirtualUUID
+    strLength, generateUUID, initListVueVirtualUUID, genRowVueVirtualUUID, deepCopy
 } from "./lib/core";
 import {newTableColumnList} from "./lib/sks-model-utils";
 import './lib/style/sks-main.css'
@@ -30,6 +30,7 @@ import {resetForm} from "./lib/ref";
 import {absNumber, negateNumber} from "./lib/sks-number-utils";
 import {request, sksConfig} from "./lib/sksConfig";
 import {rowStyleElTable} from "./lib/sks-app-utils";
+import {simulateFilterByQueryParams} from "./lib/sks-mock-utils";
 
 
 const sksUtils={
@@ -48,6 +49,7 @@ const sksUtils={
     safeGetNullEmpty,
     formatOssUrl,
     mergeFromObject,
+    deepCopy,
     isInArray,
     findRowIndexInListFromAttrName,
     isInvalid,
@@ -67,6 +69,8 @@ const sksUtils={
     rowStyleElTable,
     generateUUID,
     initListVueVirtualUUID,
+    genRowVueVirtualUUID,
+    simulateFilterByQueryParams,
 
     //modal
     msgError,
@@ -101,6 +105,16 @@ import SksTable from './lib/ui/sks-table/index.js'
 import SksPagination from './lib/ui/sks-pagination/index.js'
 import SksSelectSingleByLookupController from './lib/ui/sks-select-single-by-lookup-controller/index.js'
 import SksSelectMultipleByLookupService from "./lib/ui/sks-select-multiple-by-lookup-controller/index.js";
+import SksFilterParamDateRange from "./lib/ui/filter-param/sks-filter-param-date-range/index.js";
+import SksFilterParamInput from "./lib/ui/filter-param/sks-filter-param-input/index.js";
+import SksFilterParamDictSelect from "./lib/ui/filter-param/sks-filter-param-dict-select/index.js";
+import SksCheckbox from './lib/ui/sks-checkbox/index.js'
+import SksDate from './lib/ui/sks-date/index.js'
+import SksStatusSelect from './lib/ui/sks-status-select/index.js'
+import SksTableQueryFormEl from './lib/ui/sks-table-query-form-el/index.js'
+
+
+
 
 const components = [
     SksButton,
@@ -113,6 +127,13 @@ const components = [
     SksPagination,
     SksSelectSingleByLookupController,
     SksSelectMultipleByLookupService,
+    SksFilterParamDateRange,
+    SksFilterParamInput,
+    SksFilterParamDictSelect,
+    SksCheckbox,
+    SksDate,
+    SksStatusSelect,
+    SksTableQueryFormEl,
 ]
 
 
@@ -143,4 +164,11 @@ export default {
     SksPagination,
     SksSelectSingleByLookupController,
     SksSelectMultipleByLookupService,
+    SksFilterParamDateRange,
+    SksFilterParamInput,
+    SksFilterParamDictSelect,
+    SksCheckbox,
+    SksDate,
+    SksStatusSelect,
+    SksTableQueryFormEl,
 }
