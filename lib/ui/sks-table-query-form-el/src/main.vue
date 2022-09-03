@@ -342,13 +342,6 @@ export default {
 </style>
 
 <!--
-      <SksTableQueryFormEl :showDeleteFilter="true" :mainTable="mainTable" :queryParams="mainTable.queryParams" :showSearch="mainTable.showSearch" :queryParamsColumnList="mainTable.queryParamsColumnList" @handleQuery="handleQuery" @resetQuery="resetQuery">
-          <template slot="default" slot-scope="{queryParams}">
-          </template>
-           <template slot="buttonAfter">
-           </template>
-      </SksTableQueryFormEl>
-
         sksQueryConfigMap:{
             dictNameLike: sksParamColumn({
                 htmlType: `input`,
@@ -392,4 +385,12 @@ export default {
               this.mainTable.queryParamsColumnList= sksQueryConfigMapToList(tmp)
           })
       },
+
+      <SksTableQueryFormEl :showDeleteFilter="true" :mainTable="mainTable" :queryParams="mainTable.queryParams" :showSearch="mainTable.showSearch" :queryParamsColumnList="mainTable.queryParamsColumnList" @handleQuery="handleQuery" @resetQuery="resetQuery">
+          <template slot="default" slot-scope="{queryParams}">
+          </template>
+           <template slot="buttonAfter">
+           </template>
+      </SksTableQueryFormEl>
+
 -->
