@@ -7,11 +7,14 @@ import {
     clearFormValidate,
     equalsObj,
     findRowIndexInListFromAttrName,
-    formatOssUrl, ifNull,
+    formatOssUrl,
+    ifNull,
     isInArray,
     isInvalid,
     isNullOrUndefined,
-    mergeFromObject, notNullAndNotUndefined, parseTime,
+    mergeFromObject,
+    notNullAndNotUndefined,
+    parseTime,
     resetSksTableBefore,
     safeGet,
     safeGetNullEmpty,
@@ -19,7 +22,14 @@ import {
     setSksTableDataByPage,
     strIfEmpty,
     strIsEmpty,
-    strLength, generateUUID, initListVueVirtualUUID, genRowVueVirtualUUID, deepCopy, dictValueTypeToInteger
+    strLength,
+    generateUUID,
+    initListVueVirtualUUID,
+    genRowVueVirtualUUID,
+    deepCopy,
+    dictValueTypeToInteger,
+    resetBlank,
+    bitFlagToArray, bitFlagToStringArray, arrayToBitFlag, bitFlagAndNumber
 } from "./lib/core";
 import {newTableColumnList} from "./lib/sks-model-utils";
 import './lib/style/sks-main.css'
@@ -55,6 +65,11 @@ const sksUtils={
     isInvalid,
     dictValueTypeToInteger,
     addShowAllToFirst,
+    resetBlank,
+    bitFlagToArray,
+    bitFlagToStringArray,
+    arrayToBitFlag,
+    bitFlagAndNumber,
 
     //modelUtils
     newTableColumnList,
