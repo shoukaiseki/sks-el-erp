@@ -90,6 +90,8 @@ export default {
                 //表列 会根据 sksAppName 自动查询后台配置
                 tableColumnList: tableColumnList,
 
+                //使用 queryParamsColumnList 渲染
+                queryParamsColumnListEnable: false,
                 //搜索字段 会根据 sksAppName 自动查询后台配置
                 queryParamsColumnList: [],
 
