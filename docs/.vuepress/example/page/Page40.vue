@@ -69,9 +69,6 @@ export default {
                 ownerName: `person`,
                 uniqueId: 'personId',
 
-                //应用名称,根据改名称查询列配置信息
-                sksAppName: 'page40',
-
                 //表列 会根据 sksAppName 自动查询后台配置
                 tableColumnList: [],
 
@@ -80,10 +77,6 @@ export default {
 
                 //搜索字段 会根据 sksAppName 自动查询后台配置
                 queryParamsColumnList: [],
-                queryParamsColumnListEnable: false,
-
-                //通过 appName 查找显示列表配置信息
-                sksAppNameToJumpEditSksAppConfig: true,
 
             }
         },

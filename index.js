@@ -127,6 +127,7 @@ import SksCheckbox from './lib/ui/sks-checkbox/index.js'
 import SksDate from './lib/ui/sks-date/index.js'
 import SksStatusSelect from './lib/ui/sks-status-select/index.js'
 import SksTableQueryFormEl from './lib/ui/sks-table-query-form-el/index.js'
+import SksSelectMultipleToBitValue from './lib/ui/sks-select-multiple-to-bit-value/index.js'
 
 
 
@@ -149,6 +150,7 @@ const components = [
     SksDate,
     SksStatusSelect,
     SksTableQueryFormEl,
+    SksSelectMultipleToBitValue,
 ]
 
 
@@ -186,4 +188,5 @@ export default {
     SksDate,
     SksStatusSelect,
     SksTableQueryFormEl,
+    SksSelectMultipleToBitValue,
 }

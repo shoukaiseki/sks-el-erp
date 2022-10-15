@@ -18,7 +18,7 @@ npm publish
 ```shell
 npm publish --tag beta1
 ```
-### 按照测试版
+### 安装测试版
 ```shell
 npm install sks-plugin-el-erp@beta1
 ```

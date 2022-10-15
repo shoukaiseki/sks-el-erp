@@ -104,12 +104,8 @@ export default {
                         },
                     ]),
 
-                queryParamsColumnListEnable: false,
                 //搜索字段 会根据 sksAppName 自动查询后台配置
                 queryParamsColumnList: [],
-
-                //通过 appName 查找显示列表配置信息
-                sksAppNameToJumpEditSksAppConfig: true,
 
             }
         },
