@@ -54,7 +54,8 @@
             :default-expand-all="mainTable.defaultExpandAll"
             :header-cell-style="headerCellStyle"
         >
-            <el-table-column width="1"></el-table-column>
+            <el-table-column>
+<!--            <el-table-column width="100"></el-table-column>-->
             <el-table-column v-if="mainTable.dragSort" label="拖动排序" type="index" class-name="allowDrag"  align="center" min-width="5%"/>
             <slot name="tableColumnList-before"></slot>
 
@@ -64,7 +65,8 @@
                 <!--        </el-table-column>-->
                 <!--        动态列,列显示错位,官方建议增加一个 width为1的列-->
 <!--                <el-table-column width="1"></el-table-column>-->
-                <span v-for="(item,itemIndex) in mainTable.tableColumnList" :key="item.vueVirtualUUID">
+<!--                这里如果使用 span 则顺序会错-->
+                <template v-for="(item,itemIndex) in mainTable.tableColumnList" :key="item.vueVirtualUUID">
                     <template v-if="sksUtils.strIsEmpty(item.slot)" >
                         <!--                    当表格列项动态显示时，多次刷新，造成渲染时出现列项错乱现象
                                             加上 key="itemIndex"
@@ -139,12 +141,13 @@
                         <slot  :name="'custom-'+item.slot" :item="item" :webListPropPropConfig="webListPropPropConfig" :renderHeader="renderHeader">
                         </slot>
                     </template>
-                </span>
+                </template>
             </template>
             <template v-else>
                 <slot name="default"></slot>
             </template>
             <slot name="tableColumnList-after"></slot>
+            </el-table-column>
         </el-table>
         <SksPagination
             :page-sizes="paginationPageSizes"
