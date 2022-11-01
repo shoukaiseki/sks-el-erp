@@ -63,7 +63,7 @@ import {
 import {newSksTable} from "../../../sks-model-utils";
 
 export default {
-    name: "SksSelectMultipleByLookupService",
+    name: "SksSelectMultipleByLookupController",
     props:{
         /**
          * true: 显示为只读组建
@@ -433,8 +433,8 @@ export default {
 <!--
                                                     :valueRowList="[form.viBajp]"
 
-                <sksSelectMultipleByLookupService option-key="userId" option-label="nickName"
+                <SksSelectMultipleByLookupController option-key="userId" option-label="nickName"
                                                      bean-name="lookupSysUserToList" :formData="form"
                                                      :format-option-label="(item)=>baseFormatOptionLabel({ item: item, optionKey: `proProcedureTaskId`, relationshipNameList: [`workshopName`,`procedureConfName`] })"
-                                                     propName="workUserIdStr"></sksSelectMultipleByLookupService>
+                                                     propName="workUserIdStr"></SksSelectMultipleByLookupController>
 -->
