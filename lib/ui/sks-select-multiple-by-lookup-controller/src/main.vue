@@ -4,7 +4,7 @@
         <!--            {{formData[propName]}}-->
         <!--        </template>-->
         <!--        {{lookupDomainTable.list}}-->
-        <!--        <template v-if="autReadonly">-->
+        <!--        <template v-if="sksReadonly">-->
         <!--            <template v-for="(item,index) in currentList">-->
         <!--                <template v-for="tmp in lookupDomainTable.list">-->
         <!--                    <template v-if="item==tmp[optionKey]">-->
@@ -20,7 +20,7 @@
         <!--        </template>-->
         <!--        <template v-else>-->
             <el-select v-model="currentList" :placeholder="placeholder"
-                       :disabled="disabled||autReadonly"
+                       :disabled="disabled||sksReadonly"
                        :filterable="filterable"
                        :multiple="true"
                        :clearable="clearable"
@@ -36,7 +36,7 @@
                     :key="item[optionKey]"
                     :value="item[optionKey]"
                     :label="defaultFormatLabel(item)"
-                    :disabled="autReadonly||optionDisabledFunc(item)"
+                    :disabled="sksReadonly||optionDisabledFunc(item)"
                     class="item-option"
                 >
                     <!--只会搜索 :label 中的内容-->
@@ -68,7 +68,7 @@ export default {
         /**
          * true: 显示为只读组建
          ***/
-        autReadonly:{
+        sksReadonly:{
             type: Boolean,
             default: false
         },

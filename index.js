@@ -119,7 +119,8 @@ import SksRightToolbar from './lib/ui/sks-right-toolbar/index.js'
 import SksTable from './lib/ui/sks-table/index.js'
 import SksPagination from './lib/ui/sks-pagination/index.js'
 import SksSelectSingleByLookupController from './lib/ui/sks-select-single-by-lookup-controller/index.js'
-import SksSelectMultipleByLookupService from "./lib/ui/sks-select-multiple-by-lookup-controller/index.js";
+import SksSelectMultipleByLookupController from "./lib/ui/sks-select-multiple-by-lookup-controller/index.js";
+import SksRadioSingleByLookupController from "./lib/ui/sks-radio-single-by-lookup-controller/src";
 import SksFilterParamDateRange from "./lib/ui/filter-param/sks-filter-param-date-range/index.js";
 import SksFilterParamInput from "./lib/ui/filter-param/sks-filter-param-input/index.js";
 import SksFilterParamDictSelect from "./lib/ui/filter-param/sks-filter-param-dict-select/index.js";
@@ -142,7 +143,8 @@ const components = [
     SksTable,
     SksPagination,
     SksSelectSingleByLookupController,
-    SksSelectMultipleByLookupService,
+    SksSelectMultipleByLookupController,
+    SksRadioSingleByLookupController,
     SksFilterParamDateRange,
     SksFilterParamInput,
     SksFilterParamDictSelect,
@@ -169,7 +171,7 @@ if (typeof window !== 'undefined' && window.Vue) {
 }
 
 export default {
-    version: '2.15.3',
+    version: '1.0.6',
     install,
     SksButton,
     SksDateYmdRange,
@@ -180,7 +182,8 @@ export default {
     SksTable,
     SksPagination,
     SksSelectSingleByLookupController,
-    SksSelectMultipleByLookupService,
+    SksSelectMultipleByLookupController,
+    SksRadioSingleByLookupController,
     SksFilterParamDateRange,
     SksFilterParamInput,
     SksFilterParamDictSelect,

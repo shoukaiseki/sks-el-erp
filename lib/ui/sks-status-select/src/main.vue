@@ -11,6 +11,8 @@
 </template>
 <script>
 
+import {isNullOrUndefined} from "../../../core";
+
 export default {
     name: "SksStatusSelect",
     components: {
@@ -30,9 +32,14 @@ export default {
          * 5: 是否完结  已完结/未完结
          */
         type:{
-            type:Number,
+            type:[Number,String],
             default: 1
         },
+        /**
+         * 数组头部插入选项
+         * :unshiftOptionList="[value:'',label:'全部']"
+         */
+        unshiftOptionList:[Array],
     },
     data() {
         return {
@@ -60,7 +67,6 @@ export default {
                 this.initSwitchActiveValue();
             },
             immediate: true,
-
         },
         value: {
             handler(val) {
@@ -76,18 +82,24 @@ export default {
             },
             immediate: true,
         },
+        unshiftOptionList:{
+            handler(val) {
+                this.initSwitchActiveValue();
+            },
+            immediate: true,
+        },
     },
     methods: {
         initComponents(){
             // console.log("initComponents")
         },
         initSwitchActiveValue(){
+            let statusOptions=[]
+            if (!isNullOrUndefined(this.unshiftOptionList)) {
+                this.unshiftOptionList.push(this.unshiftOptionList)
+            }
             if (this.type == 1) {
-                this.statusOptions = [
-                    {
-                        value: '',
-                        label: '全部'
-                    },
+                statusOptions = [
                     {
                         value: '0',
                         label: '未归档'
@@ -98,11 +110,7 @@ export default {
                     },
                 ]
             }else if (this.type == 2) {
-                this.statusOptions=[
-                    {
-                        value: '',
-                        label: '全部'
-                    },
+                statusOptions=[
                     {
                         value: '0',
                         label: '启用'
@@ -113,11 +121,7 @@ export default {
                     },
                 ]
             }else if (this.type == 3) {
-                this.statusOptions=[
-                    {
-                        value: '',
-                        label: '全部'
-                    },
+                statusOptions=[
                     {
                         value: '0',
                         label: '已生效'
@@ -128,11 +132,7 @@ export default {
                     },
                 ]
             }else if (this.type == 4) {
-                this.statusOptions=[
-                    {
-                        value: '',
-                        label: '全部'
-                    },
+                statusOptions=[
                     {
                         value: '0',
                         label: '已提交'
@@ -143,11 +143,7 @@ export default {
                     },
                 ]
             }else if (this.type == 5) {
-                this.statusOptions=[
-                    {
-                        value: '',
-                        label: '全部'
-                    },
+                statusOptions=[
                     {
                         value: '0',
                         label: '未完结'
@@ -158,11 +154,7 @@ export default {
                     },
                 ]
             } else {
-                this.statusOptions=[
-                    {
-                        value: '',
-                        label: '全部'
-                    },
+                statusOptions=[
                     {
                         value: '0',
                         label: '完成'
@@ -173,6 +165,7 @@ export default {
                     },
                 ]
             }
+            this.statusOptions=statusOptions
         },
         handleChangeStatus(val){
             // let currentStatus = this.currentStatus===''?null:this.currentStatus

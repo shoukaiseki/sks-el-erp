@@ -3,7 +3,7 @@
 <!--        {{formData[propName]}}-->
         <!--        {{currentValue}}-->
         <el-select v-model="currentValue" :placeholder="placeholder"
-                   :disabled="disabled||autReadonly"
+                   :disabled="disabled||sksReadonly"
                    :filterable="filterable"
                    :multiple="false"
                    :clearable="clearable"
@@ -23,7 +23,7 @@
                 :value="item[optionKey]"
                 :label="defaultFormatLabel(item)"
                 class="item-option"
-                :disabled="autReadonly||optionDisabledFunc(item)"
+                :disabled="sksReadonly||optionDisabledFunc(item)"
             >
                 <!--只会搜索 :label 中的内容-->
                 <template>
@@ -53,7 +53,7 @@ export default {
         /**
          * true: 显示为只读组建
          ***/
-        autReadonly: {
+        sksReadonly: {
             type: Boolean,
             default: false
         },
