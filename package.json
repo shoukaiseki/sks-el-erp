@@ -13,9 +13,6 @@
     },
     "license": "MIT",
     "devDependencies": {
-        "node-scss": "7.0.3",
-        "sass": "1.32.13",
-        "sass-loader": "10.1.1",
         "@vue/component-compiler-utils": "3.3.0",
         "@vuepress/markdown": "1.9.7",
         "@vuepress/plugin-active-header-links": "2.0.0-beta.36",

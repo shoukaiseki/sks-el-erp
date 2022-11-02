@@ -113,3 +113,19 @@ server {
 
 
 ```
+
+
+# 源码编译
+## scss编译成 css
+将 package-sass221102.json 中的
+```json
+{
+"node-scss": "7.0.3",
+"sass": "1.32.13",
+"sass-loader": "10.1.1",
+}
+```
+复制到 package.json 中,然后安装依赖包后执行 
+```shell
+npm run css:build
+```

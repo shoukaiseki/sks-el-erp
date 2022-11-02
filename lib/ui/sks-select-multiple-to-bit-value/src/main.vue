@@ -116,7 +116,7 @@ export default {
 }
 </script>
 
-<style lang="scss" >
+<style lang="css" >
 .item-option span{
     white-space: pre;
 }
