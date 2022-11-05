@@ -26,7 +26,7 @@
         "vue": "2.7.10",
         "vue-server-renderer": "2.7.10",
         "vue-router": "3.5.3",
-        "vue-template-compiler": "2.6.10",
+        "vue-template-compiler": "2.7.10",
         "vuepress": "1.9.7",
         "vuepress-plugin-demo-container": "0.2.0"
     },
