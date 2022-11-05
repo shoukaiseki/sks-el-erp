@@ -79,7 +79,7 @@ export default {
 
 
             ]);
-            console.log("initMainTableParam.tableColumnList",tableColumnList)
+            // console.log("initMainTableParam.tableColumnList",tableColumnList)
             return {
                 //业务名称,通常用业务表名
                 ownerName: `person`,
@@ -105,8 +105,8 @@ export default {
 
             //模拟数据进行分页展示
             let mockPage = this.mockPagingList(queryParams);
-            console.log("mockPage.queryParams.pageNum pageSize",queryParams.pageNum,queryParams.pageSize)
-            console.log("mockPage",mockPage)
+            // console.log("mockPage.queryParams.pageNum pageSize",queryParams.pageNum,queryParams.pageSize)
+            // console.log("mockPage",mockPage)
             let saRes={
                 data:  mockPage,
             }

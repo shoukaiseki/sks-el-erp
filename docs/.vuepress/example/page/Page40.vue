@@ -90,8 +90,8 @@ export default {
 
             //模拟数据进行分页展示
             let mockPage = this.mockPagingList(queryParams);
-            console.log("mockPage.queryParams.pageNum pageSize",queryParams.pageNum,queryParams.pageSize)
-            console.log("mockPage",mockPage)
+            // console.log("mockPage.queryParams.pageNum pageSize",queryParams.pageNum,queryParams.pageSize)
+            // console.log("mockPage",mockPage)
             let saRes={
                 data:  mockPage,
             }
