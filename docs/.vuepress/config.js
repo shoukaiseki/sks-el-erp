@@ -48,17 +48,17 @@ module.exports = {
                 "copy-success": "复制成功"
             }
         },
-        '/en/': {
-            lang: 'en-US',
-            title: 'sksPluginElErp',
-            description: 'Vue-powered Static Site Generator',
-            "demo-block": {
-                "hide-text": "Hide",
-                "show-text": "Expand",
-                "copy-text": "Copy",
-                "copy-success": "Successful"
-            }
-        }
+        // '/en/': {
+        //     lang: 'en-US',
+        //     title: 'sksPluginElErp',
+        //     description: 'Vue-powered Static Site Generator',
+        //     "demo-block": {
+        //         "hide-text": "Hide",
+        //         "show-text": "Expand",
+        //         "copy-text": "Copy",
+        //         "copy-success": "Successful"
+        //     }
+        // }
     },
     sass: { indentedSyntax: true },
     scss: {
