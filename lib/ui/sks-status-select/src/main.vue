@@ -37,7 +37,7 @@ export default {
         },
         /**
          * 数组头部插入选项
-         * :unshiftOptionList="[value:'',label:'全部']"
+         * :unshiftOptionList="[{value:'',label:'全部'}]"
          */
         unshiftOptionList:[Array],
     },
@@ -70,7 +70,8 @@ export default {
         },
         value: {
             handler(val) {
-                console.log("StatusSelect.watch.value",val)
+                console.log("StatusSelect.watch.value",val,"currentValue",this.currentValue)
+                console.log("val != this.currentValue",val != this.currentValue)
                 if (val != this.currentValue) {
                     if(val === null||val===undefined){
                         this.currentStatus=val

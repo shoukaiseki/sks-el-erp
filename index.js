@@ -27,6 +27,7 @@ import {
     initListVueVirtualUUID,
     genRowVueVirtualUUID,
     deepCopy,
+    objToJsonString,
     dictValueTypeToInteger,
     resetBlank,
     bitFlagToArray, bitFlagToStringArray, arrayToBitFlag, bitFlagAndNumber
@@ -60,6 +61,7 @@ const sksUtils={
     formatOssUrl,
     mergeFromObject,
     deepCopy,
+    objToJsonString,
     isInArray,
     findRowIndexInListFromAttrName,
     isInvalid,
