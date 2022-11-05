@@ -70,7 +70,6 @@ export default {
         },
         value: {
             handler(val) {
-                console.log("StatusSelect.watch.value",val,"currentValue",this.currentValue)
                 console.log("val != this.currentValue",val != this.currentValue)
                 if (val != this.currentValue) {
                     if(val === null||val===undefined){
@@ -80,6 +79,7 @@ export default {
                     }
 
                 }
+                console.log("StatusSelect.watch.value",val,"currentValue",this.currentValue)
             },
             immediate: true,
         },
@@ -97,7 +97,7 @@ export default {
         initSwitchActiveValue(){
             let statusOptions=[]
             if (!isNullOrUndefined(this.unshiftOptionList)) {
-                this.unshiftOptionList.push(this.unshiftOptionList)
+                statusOptions.push(this.unshiftOptionList)
             }
             if (this.type == 1) {
                 statusOptions = [
