@@ -23,16 +23,16 @@
                     :unshiftOptionList="[{value:undefined,label:'全部'}]"
                     @change="handleQuery" >
                 </SksStatusSelect>
-                <el-select
-                    v-model="mainTable.queryParams.status"
-                    clearable
-                    style="width: 240px"
-                    @change="handleQuery()"
-                >
-                    <el-option key="x" label="全部" :value="undefined" />
-                    <el-option key="0" label="启用" value="0" />
-                    <el-option key="1" label="禁用" value="1" />
-                </el-select>
+<!--                <el-select-->
+<!--                    v-model="mainTable.queryParams.status"-->
+<!--                    clearable-->
+<!--                    style="width: 240px"-->
+<!--                    @change="handleQuery()"-->
+<!--                >-->
+<!--                    <el-option key="x" label="全部" :value="undefined" />-->
+<!--                    <el-option key="0" label="启用" value="0" />-->
+<!--                    <el-option key="1" label="禁用" value="1" />-->
+<!--                </el-select>-->
             </el-form-item>
             <el-form-item>
                 <el-button type="primary" icon="el-icon-search" size="mini" @click="handleQuery">搜索</el-button>
