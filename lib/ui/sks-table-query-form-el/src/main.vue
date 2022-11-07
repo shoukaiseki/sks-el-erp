@@ -78,8 +78,9 @@
 
                     <template v-else-if="item.htmlType=='unFinish0Finish1'">
                         <SksStatusSelect
+                            :form-data="queryParams.sksParams"
+                            :prop-name="item.prop"
                             ref="unFinish0Finish1SelectRef"
-                            v-model="queryParams.sksParams[item.prop]"
                             :type="5"
                             @change="handleQuery" >
                         </SksStatusSelect>

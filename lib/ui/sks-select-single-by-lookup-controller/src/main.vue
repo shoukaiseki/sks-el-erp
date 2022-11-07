@@ -60,7 +60,6 @@ export default {
         method: {
             default: 'post'
         },
-        value: [String, Number],
         //form表单数据
         formData: [Object],
         //属性名
@@ -173,13 +172,6 @@ export default {
             immediate: true,
             deep: true,
         },
-        // value: {
-        //     handler(val) {
-        //         // this.watchValue(val)
-        //         this.watchFormDataPropNameValue()
-        //     },
-        //     immediate: true,
-        // },
         valueRowList: {
             handler(val) {
                 this.mergeValueRowToList()

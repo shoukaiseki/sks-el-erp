@@ -11,18 +11,22 @@
 </template>
 <script>
 
-import {isNullOrUndefined} from "../../../core";
+import {findRowInListFromAttrName, isNullOrUndefined, safeGet} from "../../../core";
 
 export default {
     name: "SksStatusSelect",
     components: {
     },
     props: {
-        value: [String, Number],
+        // value: [String, Number],
         disabled:{
             type:Boolean,
             default:false
         },
+        //form表单数据
+        formData: [Object],
+        //属性名
+        propName: [String],
         /**
          * 状态开关类型
          * 1: 归档开关
@@ -68,20 +72,28 @@ export default {
             },
             immediate: true,
         },
-        value: {
+        // value: {
+        //     handler(val) {
+        //         console.log("val != this.currentValue",val != this.currentStatus)
+        //         if (val != this.currentStatus) {
+        //             if(val === null||val===undefined){
+        //                 this.currentStatus=val
+        //             }else{
+        //                 this.currentStatus= (val+'');
+        //             }
+        //
+        //         }
+        //         console.log("StatusSelect.watch.value",val,"currentValue",this.currentStatus)
+        //     },
+        //     immediate: true,
+        // },
+        formData: {
             handler(val) {
-                console.log("val != this.currentValue",val != this.currentValue)
-                if (val != this.currentValue) {
-                    if(val === null||val===undefined){
-                        this.currentStatus=val
-                    }else{
-                        this.currentStatus= (val+'');
-                    }
-
-                }
-                console.log("StatusSelect.watch.value",val,"currentValue",this.currentValue)
+                console.log(`watch.formData.${this.propName}=`,safeGet(this.form,this.propName),val)
+                this.watchFormDataPropNameValue()
             },
             immediate: true,
+            deep: true,
         },
         unshiftOptionList:{
             handler(val) {
@@ -96,9 +108,6 @@ export default {
         },
         initSwitchActiveValue(){
             let statusOptions=[]
-            if (!isNullOrUndefined(this.unshiftOptionList)) {
-                statusOptions.push(this.unshiftOptionList)
-            }
             if (this.type == 1) {
                 statusOptions = [
                     {
@@ -166,15 +175,74 @@ export default {
                     },
                 ]
             }
+            if (!isNullOrUndefined(this.unshiftOptionList)) {
+                for (let unshiftOption of this.unshiftOptionList) {
+                    statusOptions.unshift(unshiftOption)
+                }
+            }
             this.statusOptions=statusOptions
         },
+        watchFormDataPropNameValue() {
+            //console.log(`formData.watchValue.`, this.formData, `[${this.propName}]`)
+            if (isNullOrUndefined(this.formData)) {
+                this.watchValue(undefined)
+                return
+            }
+            if (isNullOrUndefined(this.propName)) {
+                this.watchValue(undefined)
+                return
+            }
+            //console.log(`watchValue.`, this.formData, `[${this.propName}]${this.formData[this.propName]}`)
+            this.watchValue(this.formData[this.propName])
+        },
+        watchValue(val) {
+            console.log("val != this.currentValue",val != this.currentStatus)
+            if (val != this.currentStatus) {
+                if(val === null||val===undefined){
+                    this.currentStatus=val
+                }else{
+                    this.currentStatus= (val+'');
+                }
+                this.updateValue()
+            }
+            console.log("StatusSelect.watch.value",val,"currentValue",this.currentStatus)
+        },
         handleChangeStatus(val){
-            // let currentStatus = this.currentStatus===''?null:this.currentStatus
-            console.log("val=",val)
-            let currentStatus = this.currentStatus
-            console.log("currentStatus=",currentStatus)
-            this.$emit("input", currentStatus);
-            this.$emit("change",currentStatus);
+            let row = {}
+            // if (this.currentStatus === '') {
+            //     this.currentStatus = undefined
+            // }
+            if (!isNullOrUndefined(this.currentStatus)) {
+                row = findRowInListFromAttrName(this.statusOptions, this.optionKey, this.currentStatus);
+            }
+            if (isNullOrUndefined(row)) {
+                row = {}
+            }
+            let oldVal=undefined
+            if (!isNullOrUndefined(this.formData) && !isNullOrUndefined(this.propName)) {
+                oldVal=this.formData[this.propName]
+            }
+            //更新前触发selected
+            this.$emit('selected', null, this.currentStatus,oldVal)
+            this.updateValue(this.currentStatus)
+        },
+        updateValue(newVal = this.currentStatus) {
+            // console.log("sksSelectSingleByLookupService.updateValue",this.formData,this.propName,newVal)
+            let oldVal=undefined
+            if (!isNullOrUndefined(this.formData) && !isNullOrUndefined(this.propName)) {
+                oldVal=this.formData[this.propName]
+                this.formData[this.propName] = newVal
+            }
+            if (!isNullOrUndefined(newVal)) {
+                this.$emit('clearValidate', this.propName)
+                // this.formRef?.clearValidate(this.propName)
+                // setTimeout(()=>{
+                //     this.formRef?.clearValidate(this.propName)
+                // },500)
+            }
+            this.$emit("input", {newVal,oldVal});
+            this.$emit("change", {newVal,oldVal});
+
         },
     }
 
