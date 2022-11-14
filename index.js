@@ -35,7 +35,7 @@ import {
     arrayToBitFlag,
     bitFlagAndNumber,
     getIndexByUUIDTable,
-    deleteFromVueVirtualUUID, getNewChangeRowList
+    deleteFromVueVirtualUUID, getNewChangeRowList, initRowVueVirtualUUID
 } from "./lib/core";
 import {newTableColumnList} from "./lib/sks-model-utils";
 import './lib/style/sks-main.css'
@@ -96,6 +96,7 @@ const sksUtils={
     getIndexByUUIDTable,
     deleteFromVueVirtualUUID,
     getNewChangeRowList,
+    initRowVueVirtualUUID,
 
     //modal
     msgError,
