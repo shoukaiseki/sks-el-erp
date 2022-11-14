@@ -167,6 +167,7 @@ const components = [
     SksStatusSelect,
     SksTableQueryFormEl,
     SksSelectMultipleToBitValue,
+    SksCacheTable,
 ]
 
 
