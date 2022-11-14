@@ -30,7 +30,12 @@ import {
     objToJsonString,
     dictValueTypeToInteger,
     resetBlank,
-    bitFlagToArray, bitFlagToStringArray, arrayToBitFlag, bitFlagAndNumber
+    bitFlagToArray,
+    bitFlagToStringArray,
+    arrayToBitFlag,
+    bitFlagAndNumber,
+    getIndexByUUIDTable,
+    deleteFromVueVirtualUUID, getNewChangeRowList
 } from "./lib/core";
 import {newTableColumnList} from "./lib/sks-model-utils";
 import './lib/style/sks-main.css'
@@ -88,6 +93,9 @@ const sksUtils={
     initListVueVirtualUUID,
     genRowVueVirtualUUID,
     simulateFilterByQueryParams,
+    getIndexByUUIDTable,
+    deleteFromVueVirtualUUID,
+    getNewChangeRowList,
 
     //modal
     msgError,
@@ -132,6 +140,7 @@ import SksDate from './lib/ui/sks-date/index.js'
 import SksStatusSelect from './lib/ui/sks-status-select/index.js'
 import SksTableQueryFormEl from './lib/ui/sks-table-query-form-el/index.js'
 import SksSelectMultipleToBitValue from './lib/ui/sks-select-multiple-to-bit-value/index.js'
+import SksCacheTable from "./lib/ui/sks-cache-table/index.js";
 
 
 
@@ -197,4 +206,5 @@ export default {
     SksStatusSelect,
     SksTableQueryFormEl,
     SksSelectMultipleToBitValue,
+    SksCacheTable,
 }
