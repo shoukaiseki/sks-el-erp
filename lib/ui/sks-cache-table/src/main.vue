@@ -41,17 +41,17 @@
         >
             <el-table-column v-if="mainTable.showCacheChangeFlagColumn" label="" align="center" min-width="25px" :render-header="renderHeaderCacheChangeFlagColumn">
                 <template slot-scope="{row}">
-                    <template v-if="row.virtualChangeBitFlag==CHANGE_BIT_FLAG.delete">
+                    <template v-if="row.virtualChangeBitFlag==sksUtils.CHANGE_BIT_FLAG.delete">
                         <el-tooltip className="item" effect="dark" content="该行已标识为'删除'" placement="top">
                             <i style="color: red" class="el-icon-delete"></i>
                         </el-tooltip>
                     </template>
-                    <template v-else-if="row.virtualChangeBitFlag==CHANGE_BIT_FLAG.add">
+                    <template v-else-if="row.virtualChangeBitFlag==sksUtils.CHANGE_BIT_FLAG.add">
                         <el-tooltip className="item" effect="dark" content="该行已标识为'新增'" placement="top">
                             <i style="color: blue" class="el-icon-plus"></i>
                         </el-tooltip>
                     </template>
-                    <template v-else-if="row.virtualChangeBitFlag==CHANGE_BIT_FLAG.modify">
+                    <template v-else-if="row.virtualChangeBitFlag==sksUtils.CHANGE_BIT_FLAG.modify">
                         <el-tooltip className="item" effect="dark" content="该行已标识为'修改'" placement="top">
                             <i style="color: DarkGreen" class="el-icon-edit"></i>
                         </el-tooltip>
@@ -289,9 +289,9 @@ export default {
                 initRowVueVirtualUUID(row)
             }
             if(isNullOrUndefined(row[this.mainTable.uniqueId])){
-                row.virtualChangeBitFlag= this.CHANGE_BIT_FLAG.add
+                row.virtualChangeBitFlag= this.sksUtils.CHANGE_BIT_FLAG.add
             }else{
-                row.virtualChangeBitFlag= this.CHANGE_BIT_FLAG.modify
+                row.virtualChangeBitFlag= this.sksUtils.CHANGE_BIT_FLAG.modify
             }
             let index = getIndexByUUIDTable(this.mainTable.list,row);
             if(index==-1){
@@ -313,7 +313,7 @@ export default {
             }else{
                 //如果启用虚拟删除,则
                 if(this.mainTable.deleteCacheHorizontalLine){
-                    row.virtualChangeBitFlag= this.CHANGE_BIT_FLAG.delete
+                    row.virtualChangeBitFlag= this.sksUtils.CHANGE_BIT_FLAG.delete
                     return;
                 }
                 deleteFromVueVirtualUUID(this.mainTable.list,row.vueVirtualUUID)
@@ -451,7 +451,7 @@ export default {
         handleAdd(){
             this.$refs.issueAddLineDialogRef.show2({
                 form:{
-                    virtualChangeBitFlag: this.CHANGE_BIT_FLAG.add,
+                    virtualChangeBitFlag: this.sksUtils.CHANGE_BIT_FLAG.add,
                     delFlag: this.parentData?.delFlag,
                 },
                 dialogInfo:{
