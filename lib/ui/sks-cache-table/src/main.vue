@@ -20,7 +20,7 @@
                 <!--                </template>-->
             </div>
             <slot name="top"></slot>
-            <right-toolbar
+            <sks-right-toolbar
                 :mainTable="mainTable"
                 :showTablePropName.sync="mainTable.showTablePropName"
                 :showRefreshButton="showRefreshButton"
@@ -30,7 +30,7 @@
                 <template slot="prefix">
                     <slot name="topPrefix"></slot>
                 </template>
-            </right-toolbar>
+            </sks-right-toolbar>
         </el-row>
         <el-table v-if="mainTable.showTable" v-loading="mainTable.loading" :data="mainTable.list"   @selection-change="handleSelectionChange"
                   :highlight-current-row="highlightCurrentRow"
