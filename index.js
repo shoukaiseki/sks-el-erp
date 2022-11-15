@@ -35,7 +35,12 @@ import {
     arrayToBitFlag,
     bitFlagAndNumber,
     getIndexByUUIDTable,
-    deleteFromVueVirtualUUID, getNewChangeRowList, initRowVueVirtualUUID, strTrim
+    deleteFromVueVirtualUUID,
+    getNewChangeRowList,
+    initRowVueVirtualUUID,
+    strTrim,
+    numberIsNotZeroOrNull,
+    numberIsZeroOrNull
 } from "./lib/core";
 import {newTableColumnList} from "./lib/sks-model-utils";
 import './lib/style/sks-main.css'
@@ -87,6 +92,8 @@ const sksUtils={
     //numberUtils
     negateNumber,
     absNumber,
+    numberIsNotZeroOrNull,
+    numberIsZeroOrNull,
 
     //sksTable
     resetSksTableBefore,
