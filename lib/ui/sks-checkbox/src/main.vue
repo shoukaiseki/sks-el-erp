@@ -3,7 +3,7 @@
         v-model="currentValue"
         :disabled="disabled"
         @change="handleChangeValue"
-    ></el-checkbox>
+    ><slot></slot></el-checkbox>
 </template>
 
 <script>
