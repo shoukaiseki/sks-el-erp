@@ -35,7 +35,7 @@ import {
     arrayToBitFlag,
     bitFlagAndNumber,
     getIndexByUUIDTable,
-    deleteFromVueVirtualUUID, getNewChangeRowList, initRowVueVirtualUUID
+    deleteFromVueVirtualUUID, getNewChangeRowList, initRowVueVirtualUUID, strTrim
 } from "./lib/core";
 import {newTableColumnList} from "./lib/sks-model-utils";
 import './lib/style/sks-main.css'
@@ -54,10 +54,7 @@ const sksUtils={
     notNullAndNotUndefined,
     isNullOrUndefined,
     ifNull,
-    strIsEmpty,
-    strIfEmpty,
     equalsObj,
-    strLength,
     baseFormatOptionLabel,
     isExternal,
     safeGet,
@@ -77,6 +74,12 @@ const sksUtils={
     bitFlagToStringArray,
     arrayToBitFlag,
     bitFlagAndNumber,
+
+    //str
+    strTrim,
+    strIsEmpty,
+    strIfEmpty,
+    strLength,
 
     //modelUtils
     newTableColumnList,
