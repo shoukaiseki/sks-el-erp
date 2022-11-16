@@ -41,8 +41,9 @@
         </el-row>
         <slot name="topRowAfter"></slot>
         <!--        show-summary-->
+<!--       header-dragend 列宽拖动-->
         <el-table
-            @header-dragend="headerDragend"
+            @header-dragend="()=>$emit('headerDragend',...arguments)"
             :reRender="initTableDragSort()"
             :rowKey="mainTable.rowKey"
             :ref="mainTable.uuid"
@@ -218,8 +219,6 @@ export default {
         //columnIfFunc(item)
         columnIfFunc:[Function],
 
-        //列宽可拖动
-        headerDragend: [Function],
     },
     data(){
         return {
