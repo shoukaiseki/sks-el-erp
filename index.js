@@ -87,6 +87,18 @@ const sksUtils={
     strIfEmpty,
     strLength,
 
+    //math
+    multiplyNullIsZero,
+    divideNullIsZero,
+    sumNullIsZero,
+    toNumberNullIsZero,
+    subtractNullIsZero,
+    bignumberToFixed,
+    sumFormTableList,
+    calcPercentageProgressValue,
+    calcTaxCost,
+    calcNotTaxCost,
+
     //modelUtils
     newTableColumnList,
 
@@ -156,6 +168,14 @@ import SksStatusSelect from './lib/ui/sks-status-select/index.js'
 import SksTableQueryFormEl from './lib/ui/sks-table-query-form-el/index.js'
 import SksSelectMultipleToBitValue from './lib/ui/sks-select-multiple-to-bit-value/index.js'
 import SksCacheTable from "./lib/ui/sks-cache-table/index.js";
+import {
+    bignumberToFixed, calcNotTaxCost, calcPercentageProgressValue, calcTaxCost,
+    divideNullIsZero,
+    multiplyNullIsZero,
+    subtractNullIsZero, sumFormTableList,
+    sumNullIsZero,
+    toNumberNullIsZero
+} from "./lib/sks-number-math";
 
 
 
