@@ -40,7 +40,7 @@ import {
     initRowVueVirtualUUID,
     strTrim,
     numberIsNotZeroOrNull,
-    numberIsZeroOrNull
+    numberIsZeroOrNull, arrayIsEmpty, initTreeVueVirtualUUID
 } from "./lib/core";
 import {newTableColumnList} from "./lib/sks-model-utils";
 import './lib/style/sks-main.css'
@@ -50,7 +50,7 @@ import {msgError, msgInfo, msgLoading, msgSuccess} from "./lib/modal";
 import {resetForm} from "./lib/ref";
 import {absNumber, negateNumber} from "./lib/sks-number-utils";
 import {request, sksConfig} from "./lib/sksConfig";
-import {rowStyleElTable} from "./lib/sks-app-utils";
+import {addOrUpdateRow, deleteRow, rowStyleElTable} from "./lib/sks-app-utils";
 import {simulateFilterByQueryParams} from "./lib/sks-mock-utils";
 
 
@@ -79,6 +79,7 @@ const sksUtils={
     bitFlagToStringArray,
     arrayToBitFlag,
     bitFlagAndNumber,
+    arrayIsEmpty,
 
     //str
     strTrim,
@@ -100,13 +101,16 @@ const sksUtils={
     setSksTableDataByPage,
     rowStyleElTable,
     generateUUID,
+    initTreeVueVirtualUUID,
     initListVueVirtualUUID,
+    initRowVueVirtualUUID,
     genRowVueVirtualUUID,
     simulateFilterByQueryParams,
     getIndexByUUIDTable,
     deleteFromVueVirtualUUID,
     getNewChangeRowList,
-    initRowVueVirtualUUID,
+    addOrUpdateRow,
+    deleteRow,
 
     //modal
     msgError,

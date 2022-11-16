@@ -42,6 +42,7 @@
         <slot name="topRowAfter"></slot>
         <!--        show-summary-->
         <el-table
+            @header-dragend="headerDragend"
             :reRender="initTableDragSort()"
             :rowKey="mainTable.rowKey"
             :ref="mainTable.uuid"
@@ -216,6 +217,9 @@ export default {
         //是否显示列,return true: 显示,false不显示
         //columnIfFunc(item)
         columnIfFunc:[Function],
+
+        //列宽可拖动
+        headerDragend: [Function],
     },
     data(){
         return {
