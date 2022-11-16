@@ -22,10 +22,11 @@
         "element-ui": "2.15.3",
         "highlight.js": "9.18.5",
         "markdown-it": "12.3.2",
+        "mathjs": "^11.3.3",
         "mockjs": "1.1.0",
         "vue": "2.7.10",
-        "vue-server-renderer": "2.7.10",
         "vue-router": "3.5.3",
+        "vue-server-renderer": "2.7.10",
         "vue-template-compiler": "2.7.10",
         "vuepress": "1.9.7",
         "vuepress-plugin-demo-container": "0.2.0"
