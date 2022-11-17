@@ -168,6 +168,8 @@ import SksStatusSelect from './lib/ui/sks-status-select/index.js'
 import SksTableQueryFormEl from './lib/ui/sks-table-query-form-el/index.js'
 import SksSelectMultipleToBitValue from './lib/ui/sks-select-multiple-to-bit-value/index.js'
 import SksCacheTable from "./lib/ui/sks-cache-table/index.js";
+import SksHtmlMessagePromptDialog from "./lib/ui/sks-html-message-prompt-dialog/index.js";
+
 import {
     bignumberToFixed, calcNotTaxCost, calcPercentageProgressValue, calcTaxCost,
     divideNullIsZero,
@@ -202,6 +204,7 @@ const components = [
     SksTableQueryFormEl,
     SksSelectMultipleToBitValue,
     SksCacheTable,
+    SksHtmlMessagePromptDialog,
 ]
 
 
@@ -243,4 +246,5 @@ export default {
     SksTableQueryFormEl,
     SksSelectMultipleToBitValue,
     SksCacheTable,
+    SksHtmlMessagePromptDialog,
 }
