@@ -9,3 +9,4 @@ serverless.yml
 npm-**
 package-lock.json
 .temp
+.idea

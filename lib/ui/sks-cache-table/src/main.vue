@@ -33,6 +33,7 @@
             </sks-right-toolbar>
         </el-row>
         <el-table v-if="mainTable.showTable" v-loading="mainTable.loading" :data="mainTable.list"   @selection-change="handleSelectionChange"
+                  :height="mainTable.tableHeight"
                   :highlight-current-row="highlightCurrentRow"
                   :row-style="rowStyle"
                   @row-click="rowClickMainTable"
