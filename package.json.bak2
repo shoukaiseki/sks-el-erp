@@ -1,0 +1,53 @@
+{
+  "name": "sks-plugin-el-erp",
+  "version": "1.0.6-beta.74",
+  "description": "用于erp的element扩展",
+  "main": "index.js",
+  "author": "shoukaiseki",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "css:build": "sass --watch lib/style-sass/:lib/style/",
+    "dev": "vuepress dev docs --port 28088",
+    "docs:dev": "vuepress dev docs --port 28088 --temp .temp",
+    "docs:build": "vuepress build docs",
+    "build:prod": "rimraf dist&&cross-env BABEL_ENV=utils babel lib --out-dir dist  --ignore node_modules --ignore src/index.js "
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@babel/plugin-proposal-optional-chaining": "^7.21.0",
+    "@vue/cli-plugin-babel": "^5.0.8",
+    "@vue/component-compiler-utils": "3.3.0",
+    "@vuepress/markdown": "1.9.7",
+    "@vuepress/plugin-active-header-links": "2.0.0-beta.36",
+    "axios": "0.24.0",
+    "babel-cli": "^6.26.0",
+    "babel-core": "^6.26.3",
+    "babel-loader": "^7.1.5",
+    "babel-plugin-add-module-exports": "^0.2.1",
+    "babel-plugin-istanbul": "^4.1.1",
+    "babel-plugin-module-resolver": "^2.2.0",
+    "babel-plugin-syntax-jsx": "^6.18.0",
+    "babel-plugin-transform-vue-jsx": "^3.7.0",
+    "babel-preset-env": "^1.7.0",
+    "babel-preset-stage-2": "^6.24.1",
+    "babel-regenerator-runtime": "^6.5.0",
+    "chalk": "2.4.2",
+    "clipboard": "2.0.8",
+    "cross-env": "^7.0.3",
+    "element-ui": "2.15.3",
+    "highlight.js": "9.18.5",
+    "markdown-it": "12.3.2",
+    "mathjs": "11.3.3",
+    "mockjs": "1.1.0",
+    "vue": "2.7.10",
+    "vue-router": "3.5.3",
+    "vue-server-renderer": "2.7.10",
+    "vue-template-compiler": "2.7.10",
+    "vuepress": "1.9.7",
+    "vuepress-plugin-demo-container": "0.2.0"
+  },
+  "dependencies": {
+    "babel-helper-vue-jsx-merge-props": "^2.0.0",
+    "sortablejs": "1.15.0"
+  }
+}
