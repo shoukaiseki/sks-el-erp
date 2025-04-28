@@ -180,7 +180,7 @@ export default {
         },
         formData: {
             handler(val) {
-                console.log(`watch.formData.${this.propName}=`,safeGet(this.form,this.propName),val)
+                console.log(`watch.formData.${this.propName}=`,safeGet(this.formData,this.propName),val)
                 this.watchFormDataPropNameValue()
             },
             immediate: true,

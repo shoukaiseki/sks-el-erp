@@ -1,5 +1,10 @@
 # element用于erp的扩展
 
+## 发布前配置
+```
+npm login --registry=https://registry.npmjs.org
+```
+
 # 发布新版本
 ## 正式版
 ```shell
@@ -16,7 +21,7 @@ npm publish
 ```
 ### 发布测试版
 ```shell
-npm publish --tag beta1
+npm publish --tag beta1 --registry=https://registry.npmjs.org
 ```
 ### 安装测试版
 ```shell
