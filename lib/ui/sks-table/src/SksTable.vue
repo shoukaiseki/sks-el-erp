@@ -30,6 +30,7 @@
             <sks-right-toolbar
                 :mainTable="mainTable"
                 :showRefreshButton="showRefreshButton"
+                :showTablePropNameButton="showTablePropNameButton"
                 :showTablePropName.sync="mainTable.showTablePropName"
                 :showTable.sync="mainTable.showTable" :showAllColumnButton="mainTable.showAllColumnButton" :showAllColumn.sync="mainTable.showAllColumn"
                 :showSearchButton.sync="mainTable.showSearchButton"
@@ -186,6 +187,11 @@ export default {
     props:{
         //显示刷新按钮
         showRefreshButton: {
+            type: Boolean,
+            default: true,
+        },
+        //显示列表字段属性按钮
+        showTablePropNameButton: {
             type: Boolean,
             default: true,
         },

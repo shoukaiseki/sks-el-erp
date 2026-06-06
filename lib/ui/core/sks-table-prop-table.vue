@@ -44,7 +44,8 @@
 </template>
 
 <script>
-import {formatWebListPropConfigDescription, isNullOrUndefined} from "../../core";
+import {formatWebListPropConfigDescription} from "../../sks-app-utils";
+import { isNullOrUndefined} from "../../core";
 
 export default {
     name: 'SksTablePropTable',
